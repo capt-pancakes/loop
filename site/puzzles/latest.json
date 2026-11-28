@@ -1,62 +1,54 @@
 {
-  "number": 145,
-  "date": "2026-11-27",
-  "id": "0f6176c3735f",
+  "number": 146,
+  "date": "2026-11-28",
+  "id": "0ce87283d866",
   "words": [
-    "CAT",
-    "FISH",
-    "STAR",
-    "LIGHT",
-    "HIGH",
-    "WAY"
+    "GAME",
+    "HAIR",
+    "NET",
+    "TEAM",
+    "MATE",
+    "PLAY"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "CAT|FISH": [
-      "comp",
-      "CATFISH"
-    ],
-    "CAT|STAR": [
+    "GAME|HAIR": [
       "shar",
-      "FISH"
+      "BALL"
     ],
-    "CAT|WAY": [
+    "GAME|MATE": [
       "shar",
-      "WALK"
+      "PLAY"
     ],
-    "FISH|STAR": [
+    "GAME|PLAY": [
       "comp",
-      "STARFISH"
+      "GAMEPLAY"
     ],
-    "FISH|LIGHT": [
+    "HAIR|NET": [
+      "comp",
+      "HAIRNET"
+    ],
+    "NET|TEAM": [
       "shar",
-      "STAR"
+      "WORK"
     ],
-    "LIGHT|STAR": [
+    "MATE|TEAM": [
       "comp",
-      "STARLIGHT"
+      "TEAMMATE"
     ],
-    "HIGH|STAR": [
+    "PLAY|TEAM": [
       "shar",
-      "LIGHT"
+      "MATE"
     ],
-    "HIGH|LIGHT": [
+    "MATE|PLAY": [
       "comp",
-      "HIGHLIGHT"
-    ],
-    "LIGHT|WAY": [
-      "shar",
-      "HIGH"
-    ],
-    "HIGH|WAY": [
-      "comp",
-      "HIGHWAY"
+      "PLAYMATE"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 36
   }
 }

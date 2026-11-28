@@ -1,0 +1,64 @@
+{
+  "id": "161652aa41c2",
+  "words": [
+    "CAST",
+    "DOOR",
+    "HOUSE",
+    "FLY",
+    "PAPER",
+    "NEWS"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "CAST|DOOR": [
+      "shar",
+      "OUT"
+    ],
+    "CAST|HOUSE": [
+      "shar",
+      "OUT"
+    ],
+    "CAST|PAPER": [
+      "shar",
+      "NEWS"
+    ],
+    "CAST|NEWS": [
+      "comp",
+      "NEWSCAST"
+    ],
+    "DOOR|HOUSE": [
+      "shar",
+      "OUT"
+    ],
+    "DOOR|PAPER": [
+      "shar",
+      "BACK"
+    ],
+    "FLY|HOUSE": [
+      "comp",
+      "HOUSEFLY"
+    ],
+    "HOUSE|PAPER": [
+      "shar",
+      "WORK"
+    ],
+    "FLY|PAPER": [
+      "comp",
+      "FLYPAPER"
+    ],
+    "FLY|NEWS": [
+      "shar",
+      "PAPER"
+    ],
+    "NEWS|PAPER": [
+      "comp",
+      "NEWSPAPER"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}
