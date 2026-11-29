@@ -1,5 +1,5 @@
 {
-  "nextNumber": 147,
+  "nextNumber": 148,
   "puzzles": [
     {
       "number": 1,
@@ -1897,6 +1897,19 @@
         "TEAM",
         "MATE",
         "PLAY"
+      ]
+    },
+    {
+      "number": 147,
+      "date": "2026-11-29",
+      "id": "029c89e8e98c",
+      "words": [
+        "BURN",
+        "CAST",
+        "TIME",
+        "NIGHT",
+        "FALL",
+        "WIND"
       ]
     }
   ]

@@ -1,0 +1,56 @@
+{
+  "id": "0228650edb48",
+  "words": [
+    "FARE",
+    "MAIL",
+    "LIST",
+    "PLAY",
+    "TIME",
+    "WAR"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "FARE|MAIL": [
+      "shar",
+      "AIR"
+    ],
+    "FARE|TIME": [
+      "shar",
+      "WAR"
+    ],
+    "FARE|WAR": [
+      "comp",
+      "WARFARE"
+    ],
+    "LIST|MAIL": [
+      "shar",
+      "BLACK"
+    ],
+    "LIST|PLAY": [
+      "comp",
+      "PLAYLIST"
+    ],
+    "LIST|TIME": [
+      "shar",
+      "PLAY"
+    ],
+    "PLAY|TIME": [
+      "comp",
+      "PLAYTIME"
+    ],
+    "PLAY|WAR": [
+      "shar",
+      "TIME"
+    ],
+    "TIME|WAR": [
+      "comp",
+      "WARTIME"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}
