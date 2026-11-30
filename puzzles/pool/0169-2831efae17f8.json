@@ -1,0 +1,68 @@
+{
+  "id": "2831efae17f8",
+  "words": [
+    "BALL",
+    "HAIR",
+    "CUT",
+    "SHORT",
+    "FALL",
+    "SNOW"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BALL|HAIR": [
+      "comp",
+      "HAIRBALL"
+    ],
+    "BALL|CUT": [
+      "shar",
+      "HAIR"
+    ],
+    "BALL|FALL": [
+      "shar",
+      "FOOT"
+    ],
+    "BALL|SNOW": [
+      "comp",
+      "SNOWBALL"
+    ],
+    "CUT|HAIR": [
+      "comp",
+      "HAIRCUT"
+    ],
+    "HAIR|SHORT": [
+      "shar",
+      "CUT"
+    ],
+    "HAIR|SNOW": [
+      "shar",
+      "BALL"
+    ],
+    "CUT|SHORT": [
+      "comp",
+      "SHORTCUT"
+    ],
+    "CUT|FALL": [
+      "shar",
+      "BACK"
+    ],
+    "FALL|SHORT": [
+      "comp",
+      "SHORTFALL"
+    ],
+    "SHORT|SNOW": [
+      "shar",
+      "FALL"
+    ],
+    "FALL|SNOW": [
+      "comp",
+      "SNOWFALL"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 45
+  }
+}

@@ -1,66 +1,70 @@
 {
-  "number": 147,
-  "date": "2026-11-29",
-  "id": "029c89e8e98c",
+  "number": 148,
+  "date": "2026-11-30",
+  "id": "283ba7a3f6d0",
   "words": [
-    "BURN",
-    "CAST",
-    "TIME",
-    "NIGHT",
-    "FALL",
-    "WIND"
+    "BOARD",
+    "SPRING",
+    "HAND",
+    "SHORT",
+    "CAKE",
+    "WALK"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BURN|CAST": [
-      "shar",
-      "OUT"
-    ],
-    "BURN|TIME": [
-      "shar",
-      "OUT"
-    ],
-    "BURN|FALL": [
-      "shar",
-      "OUT"
-    ],
-    "BURN|WIND": [
+    "BOARD|SPRING": [
       "comp",
-      "WINDBURN"
+      "SPRINGBOARD"
     ],
-    "CAST|TIME": [
+    "BOARD|HAND": [
       "shar",
-      "OUT"
+      "OVER"
     ],
-    "CAST|FALL": [
+    "BOARD|CAKE": [
       "shar",
-      "OUT"
+      "CUP"
     ],
-    "NIGHT|TIME": [
+    "BOARD|WALK": [
       "comp",
-      "NIGHTTIME"
+      "BOARDWALK"
     ],
-    "FALL|TIME": [
-      "shar",
-      "OUT"
-    ],
-    "FALL|NIGHT": [
+    "HAND|SPRING": [
       "comp",
-      "NIGHTFALL"
+      "HANDSPRING"
     ],
-    "NIGHT|WIND": [
+    "SHORT|SPRING": [
       "shar",
-      "FALL"
+      "HAND"
     ],
-    "FALL|WIND": [
+    "SPRING|WALK": [
+      "shar",
+      "BOARD"
+    ],
+    "HAND|SHORT": [
       "comp",
-      "WINDFALL"
+      "SHORTHAND"
+    ],
+    "CAKE|HAND": [
+      "shar",
+      "SHORT"
+    ],
+    "CAKE|SHORT": [
+      "comp",
+      "SHORTCAKE"
+    ],
+    "SHORT|WALK": [
+      "shar",
+      "CAKE"
+    ],
+    "CAKE|WALK": [
+      "comp",
+      "CAKEWALK"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 4,
-    "shar": 2,
-    "score": 36
+    "comp": 6,
+    "shar": 0,
+    "score": 44
   }
 }

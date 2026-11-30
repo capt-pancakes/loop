@@ -1,5 +1,5 @@
 {
-  "nextNumber": 148,
+  "nextNumber": 149,
   "puzzles": [
     {
       "number": 1,
@@ -1910,6 +1910,19 @@
         "NIGHT",
         "FALL",
         "WIND"
+      ]
+    },
+    {
+      "number": 148,
+      "date": "2026-11-30",
+      "id": "283ba7a3f6d0",
+      "words": [
+        "BOARD",
+        "SPRING",
+        "HAND",
+        "SHORT",
+        "CAKE",
+        "WALK"
       ]
     }
   ]
