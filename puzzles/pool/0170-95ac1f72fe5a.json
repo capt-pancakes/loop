@@ -1,0 +1,68 @@
+{
+  "id": "95ac1f72fe5a",
+  "words": [
+    "BOX",
+    "GEAR",
+    "SHIFT",
+    "NIGHT",
+    "STICK",
+    "MATCH"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BOX|GEAR": [
+      "comp",
+      "GEARBOX"
+    ],
+    "BOX|SHIFT": [
+      "shar",
+      "GEAR"
+    ],
+    "BOX|STICK": [
+      "shar",
+      "MATCH"
+    ],
+    "BOX|MATCH": [
+      "comp",
+      "MATCHBOX"
+    ],
+    "GEAR|SHIFT": [
+      "comp",
+      "GEARSHIFT"
+    ],
+    "GEAR|NIGHT": [
+      "shar",
+      "SHIFT"
+    ],
+    "GEAR|MATCH": [
+      "shar",
+      "BOX"
+    ],
+    "NIGHT|SHIFT": [
+      "comp",
+      "NIGHTSHIFT"
+    ],
+    "SHIFT|STICK": [
+      "shar",
+      "NIGHT"
+    ],
+    "NIGHT|STICK": [
+      "comp",
+      "NIGHTSTICK"
+    ],
+    "MATCH|NIGHT": [
+      "shar",
+      "STICK"
+    ],
+    "MATCH|STICK": [
+      "comp",
+      "MATCHSTICK"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
