@@ -1,5 +1,5 @@
 {
-  "nextNumber": 150,
+  "nextNumber": 151,
   "puzzles": [
     {
       "number": 1,
@@ -1936,6 +1936,19 @@
         "HORSE",
         "PLAY",
         "PEN"
+      ]
+    },
+    {
+      "number": 150,
+      "date": "2026-12-03",
+      "id": "1582ac2e1224",
+      "words": [
+        "BOX",
+        "CAR",
+        "POOL",
+        "SHOW",
+        "TIME",
+        "LUNCH"
       ]
     }
   ]

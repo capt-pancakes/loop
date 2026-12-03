@@ -1,70 +1,66 @@
 {
-  "number": 149,
-  "date": "2026-12-01",
-  "id": "1982fc50e035",
+  "number": 150,
+  "date": "2026-12-03",
+  "id": "1582ac2e1224",
   "words": [
-    "BULL",
-    "HORN",
-    "SHOE",
-    "HORSE",
-    "PLAY",
-    "PEN"
+    "BOX",
+    "CAR",
+    "POOL",
+    "SHOW",
+    "TIME",
+    "LUNCH"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BULL|HORN": [
+    "BOX|CAR": [
       "comp",
-      "BULLHORN"
+      "BOXCAR"
     ],
-    "BULL|SHOE": [
+    "BOX|POOL": [
       "shar",
-      "HORN"
+      "CAR"
     ],
-    "BULL|PLAY": [
+    "BOX|TIME": [
       "shar",
-      "PEN"
+      "LUNCH"
     ],
-    "BULL|PEN": [
+    "BOX|LUNCH": [
       "comp",
-      "BULLPEN"
+      "LUNCHBOX"
     ],
-    "HORN|SHOE": [
+    "CAR|POOL": [
       "comp",
-      "SHOEHORN"
+      "CARPOOL"
     ],
-    "HORN|HORSE": [
+    "CAR|SHOW": [
       "shar",
-      "SHOE"
+      "SIDE"
     ],
-    "HORN|PEN": [
+    "CAR|LUNCH": [
       "shar",
-      "BULL"
+      "BOX"
     ],
-    "HORSE|SHOE": [
+    "POOL|SHOW": [
+      "shar",
+      "SIDE"
+    ],
+    "SHOW|TIME": [
       "comp",
-      "HORSESHOE"
+      "SHOWTIME"
     ],
-    "PLAY|SHOE": [
+    "LUNCH|SHOW": [
       "shar",
-      "HORSE"
+      "TIME"
     ],
-    "HORSE|PLAY": [
+    "LUNCH|TIME": [
       "comp",
-      "HORSEPLAY"
-    ],
-    "HORSE|PEN": [
-      "shar",
-      "PLAY"
-    ],
-    "PEN|PLAY": [
-      "comp",
-      "PLAYPEN"
+      "LUNCHTIME"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 6,
-    "shar": 0,
-    "score": 44
+    "comp": 5,
+    "shar": 1,
+    "score": 41
   }
 }

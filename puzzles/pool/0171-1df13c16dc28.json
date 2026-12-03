@@ -1,0 +1,60 @@
+{
+  "id": "1df13c16dc28",
+  "words": [
+    "BOY",
+    "PLAY",
+    "TIME",
+    "NIGHT",
+    "STICK",
+    "YARD"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BOY|PLAY": [
+      "comp",
+      "PLAYBOY"
+    ],
+    "BOY|TIME": [
+      "shar",
+      "PLAY"
+    ],
+    "BOY|YARD": [
+      "shar",
+      "SCHOOL"
+    ],
+    "PLAY|TIME": [
+      "comp",
+      "PLAYTIME"
+    ],
+    "NIGHT|PLAY": [
+      "shar",
+      "TIME"
+    ],
+    "NIGHT|TIME": [
+      "comp",
+      "NIGHTTIME"
+    ],
+    "STICK|TIME": [
+      "shar",
+      "NIGHT"
+    ],
+    "NIGHT|STICK": [
+      "comp",
+      "NIGHTSTICK"
+    ],
+    "NIGHT|YARD": [
+      "shar",
+      "STICK"
+    ],
+    "STICK|YARD": [
+      "comp",
+      "YARDSTICK"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
