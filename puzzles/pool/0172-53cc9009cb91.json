@@ -1,0 +1,60 @@
+{
+  "id": "53cc9009cb91",
+  "words": [
+    "DUST",
+    "MILL",
+    "WIND",
+    "TAIL",
+    "FISH",
+    "STAR"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "DUST|MILL": [
+      "shar",
+      "SAW"
+    ],
+    "DUST|FISH": [
+      "shar",
+      "STAR"
+    ],
+    "DUST|STAR": [
+      "comp",
+      "STARDUST"
+    ],
+    "MILL|WIND": [
+      "comp",
+      "WINDMILL"
+    ],
+    "MILL|TAIL": [
+      "shar",
+      "WIND"
+    ],
+    "TAIL|WIND": [
+      "comp",
+      "TAILWIND"
+    ],
+    "FISH|WIND": [
+      "shar",
+      "TAIL"
+    ],
+    "FISH|TAIL": [
+      "comp",
+      "FISHTAIL"
+    ],
+    "STAR|TAIL": [
+      "shar",
+      "FISH"
+    ],
+    "FISH|STAR": [
+      "comp",
+      "STARFISH"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
