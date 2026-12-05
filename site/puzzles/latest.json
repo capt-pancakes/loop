@@ -1,66 +1,58 @@
 {
-  "number": 151,
-  "date": "2026-12-04",
-  "id": "005ad5e1441a",
+  "number": 152,
+  "date": "2026-12-05",
+  "id": "0a61df1a909b",
   "words": [
-    "BURN",
-    "LINE",
-    "HEAD",
-    "STONE",
-    "MILL",
-    "WIND"
+    "CHAIR",
+    "DECK",
+    "FREE",
+    "HAIR",
+    "PIN",
+    "WHEEL"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BURN|LINE": [
-      "shar",
-      "OUT"
-    ],
-    "BURN|MILL": [
-      "shar",
-      "WIND"
-    ],
-    "BURN|WIND": [
+    "CHAIR|DECK": [
       "comp",
-      "WINDBURN"
+      "DECKCHAIR"
     ],
-    "HEAD|LINE": [
-      "comp",
-      "HEADLINE"
-    ],
-    "LINE|STONE": [
+    "CHAIR|PIN": [
       "shar",
-      "HEAD"
+      "WHEEL"
     ],
-    "LINE|WIND": [
-      "shar",
-      "PIPE"
-    ],
-    "HEAD|STONE": [
+    "CHAIR|WHEEL": [
       "comp",
-      "HEADSTONE"
+      "WHEELCHAIR"
     ],
-    "HEAD|MILL": [
+    "DECK|FREE": [
       "shar",
-      "STONE"
+      "HAND"
     ],
-    "MILL|STONE": [
-      "comp",
-      "MILLSTONE"
-    ],
-    "STONE|WIND": [
+    "DECK|WHEEL": [
       "shar",
-      "MILL"
+      "CHAIR"
     ],
-    "MILL|WIND": [
+    "FREE|HAIR": [
+      "shar",
+      "STYLE"
+    ],
+    "HAIR|PIN": [
       "comp",
-      "WINDMILL"
+      "HAIRPIN"
+    ],
+    "HAIR|WHEEL": [
+      "shar",
+      "PIN"
+    ],
+    "PIN|WHEEL": [
+      "comp",
+      "PINWHEEL"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 36
   }
 }

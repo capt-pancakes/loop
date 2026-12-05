@@ -1,0 +1,56 @@
+{
+  "id": "160364c27da7",
+  "words": [
+    "BROW",
+    "EYE",
+    "HEAD",
+    "STONE",
+    "MOON",
+    "LIGHT"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BROW|EYE": [
+      "comp",
+      "EYEBROW"
+    ],
+    "BROW|LIGHT": [
+      "shar",
+      "HIGH"
+    ],
+    "EYE|HEAD": [
+      "shar",
+      "RED"
+    ],
+    "HEAD|STONE": [
+      "comp",
+      "HEADSTONE"
+    ],
+    "HEAD|MOON": [
+      "shar",
+      "LIGHT"
+    ],
+    "HEAD|LIGHT": [
+      "comp",
+      "HEADLIGHT"
+    ],
+    "MOON|STONE": [
+      "comp",
+      "MOONSTONE"
+    ],
+    "LIGHT|STONE": [
+      "shar",
+      "LIME"
+    ],
+    "LIGHT|MOON": [
+      "comp",
+      "MOONLIGHT"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}
