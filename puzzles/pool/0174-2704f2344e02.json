@@ -1,0 +1,56 @@
+{
+  "id": "2704f2344e02",
+  "words": [
+    "ARM",
+    "BALL",
+    "FOOT",
+    "WAY",
+    "HIGH",
+    "CHAIR"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "ARM|BALL": [
+      "shar",
+      "FIRE"
+    ],
+    "ARM|FOOT": [
+      "shar",
+      "REST"
+    ],
+    "ARM|HIGH": [
+      "shar",
+      "CHAIR"
+    ],
+    "ARM|CHAIR": [
+      "comp",
+      "ARMCHAIR"
+    ],
+    "BALL|FOOT": [
+      "comp",
+      "FOOTBALL"
+    ],
+    "FOOT|WAY": [
+      "shar",
+      "PATH"
+    ],
+    "HIGH|WAY": [
+      "comp",
+      "HIGHWAY"
+    ],
+    "CHAIR|WAY": [
+      "shar",
+      "HIGH"
+    ],
+    "CHAIR|HIGH": [
+      "comp",
+      "HIGHCHAIR"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

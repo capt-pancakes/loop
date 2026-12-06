@@ -1,52 +1,48 @@
 {
-  "number": 152,
-  "date": "2026-12-05",
-  "id": "0a61df1a909b",
+  "number": 153,
+  "date": "2026-12-06",
+  "id": "127e849dde3f",
   "words": [
-    "CHAIR",
-    "DECK",
-    "FREE",
-    "HAIR",
-    "PIN",
-    "WHEEL"
+    "BOY",
+    "COW",
+    "HIDE",
+    "FALL",
+    "WATER",
+    "GROUND"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "CHAIR|DECK": [
+    "BOY|COW": [
       "comp",
-      "DECKCHAIR"
+      "COWBOY"
     ],
-    "CHAIR|PIN": [
+    "BOY|HIDE": [
       "shar",
-      "WHEEL"
+      "COW"
     ],
-    "CHAIR|WHEEL": [
+    "BOY|GROUND": [
+      "shar",
+      "PLAY"
+    ],
+    "COW|HIDE": [
       "comp",
-      "WHEELCHAIR"
+      "COWHIDE"
     ],
-    "DECK|FREE": [
+    "FALL|HIDE": [
       "shar",
-      "HAND"
+      "OUT"
     ],
-    "DECK|WHEEL": [
-      "shar",
-      "CHAIR"
-    ],
-    "FREE|HAIR": [
-      "shar",
-      "STYLE"
-    ],
-    "HAIR|PIN": [
+    "FALL|WATER": [
       "comp",
-      "HAIRPIN"
+      "WATERFALL"
     ],
-    "HAIR|WHEEL": [
+    "FALL|GROUND": [
       "shar",
-      "PIN"
+      "BACK"
     ],
-    "PIN|WHEEL": [
+    "GROUND|WATER": [
       "comp",
-      "PINWHEEL"
+      "GROUNDWATER"
     ]
   },
   "meta": {

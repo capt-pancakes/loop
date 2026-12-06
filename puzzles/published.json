@@ -1,5 +1,5 @@
 {
-  "nextNumber": 153,
+  "nextNumber": 154,
   "puzzles": [
     {
       "number": 1,
@@ -1975,6 +1975,19 @@
         "HAIR",
         "PIN",
         "WHEEL"
+      ]
+    },
+    {
+      "number": 153,
+      "date": "2026-12-06",
+      "id": "127e849dde3f",
+      "words": [
+        "BOY",
+        "COW",
+        "HIDE",
+        "FALL",
+        "WATER",
+        "GROUND"
       ]
     }
   ]
