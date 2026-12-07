@@ -1,5 +1,5 @@
 {
-  "nextNumber": 154,
+  "nextNumber": 155,
   "puzzles": [
     {
       "number": 1,
@@ -1988,6 +1988,19 @@
         "FALL",
         "WATER",
         "GROUND"
+      ]
+    },
+    {
+      "number": 154,
+      "date": "2026-12-07",
+      "id": "044ad27b1a3c",
+      "words": [
+        "FARM",
+        "HOUSE",
+        "WARE",
+        "HARD",
+        "WOOD",
+        "LAND"
       ]
     }
   ]

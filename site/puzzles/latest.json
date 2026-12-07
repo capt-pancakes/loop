@@ -1,54 +1,74 @@
 {
-  "number": 153,
-  "date": "2026-12-06",
-  "id": "127e849dde3f",
+  "number": 154,
+  "date": "2026-12-07",
+  "id": "044ad27b1a3c",
   "words": [
-    "BOY",
-    "COW",
-    "HIDE",
-    "FALL",
-    "WATER",
-    "GROUND"
+    "FARM",
+    "HOUSE",
+    "WARE",
+    "HARD",
+    "WOOD",
+    "LAND"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BOY|COW": [
+    "FARM|HOUSE": [
       "comp",
-      "COWBOY"
+      "FARMHOUSE"
     ],
-    "BOY|HIDE": [
+    "FARM|WARE": [
       "shar",
-      "COW"
+      "HOUSE"
     ],
-    "BOY|GROUND": [
+    "FARM|WOOD": [
       "shar",
-      "PLAY"
+      "LAND"
     ],
-    "COW|HIDE": [
+    "FARM|LAND": [
       "comp",
-      "COWHIDE"
+      "FARMLAND"
     ],
-    "FALL|HIDE": [
-      "shar",
-      "OUT"
-    ],
-    "FALL|WATER": [
+    "HOUSE|WARE": [
       "comp",
-      "WATERFALL"
+      "WAREHOUSE"
     ],
-    "FALL|GROUND": [
+    "HARD|HOUSE": [
       "shar",
-      "BACK"
+      "WARE"
     ],
-    "GROUND|WATER": [
+    "HOUSE|WOOD": [
+      "shar",
+      "DOG"
+    ],
+    "HOUSE|LAND": [
+      "shar",
+      "FARM"
+    ],
+    "HARD|WARE": [
       "comp",
-      "GROUNDWATER"
+      "HARDWARE"
+    ],
+    "WARE|WOOD": [
+      "shar",
+      "HARD"
+    ],
+    "HARD|WOOD": [
+      "comp",
+      "HARDWOOD"
+    ],
+    "HARD|LAND": [
+      "shar",
+      "WOOD"
+    ],
+    "LAND|WOOD": [
+      "comp",
+      "WOODLAND"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 4,
-    "shar": 2,
-    "score": 36
+    "comp": 6,
+    "shar": 0,
+    "score": 44
   }
 }

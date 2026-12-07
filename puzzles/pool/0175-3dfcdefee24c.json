@@ -1,0 +1,68 @@
+{
+  "id": "3dfcdefee24c",
+  "words": [
+    "HIGH",
+    "LAND",
+    "MARK",
+    "POST",
+    "LAMP",
+    "LIGHT"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "HIGH|LAND": [
+      "comp",
+      "HIGHLAND"
+    ],
+    "HIGH|MARK": [
+      "shar",
+      "LAND"
+    ],
+    "HIGH|LAMP": [
+      "shar",
+      "LIGHT"
+    ],
+    "HIGH|LIGHT": [
+      "comp",
+      "HIGHLIGHT"
+    ],
+    "LAND|MARK": [
+      "comp",
+      "LANDMARK"
+    ],
+    "LAND|POST": [
+      "shar",
+      "MARK"
+    ],
+    "LAND|LIGHT": [
+      "shar",
+      "HIGH"
+    ],
+    "MARK|POST": [
+      "comp",
+      "POSTMARK"
+    ],
+    "LAMP|MARK": [
+      "shar",
+      "POST"
+    ],
+    "LAMP|POST": [
+      "comp",
+      "LAMPPOST"
+    ],
+    "LIGHT|POST": [
+      "shar",
+      "LAMP"
+    ],
+    "LAMP|LIGHT": [
+      "comp",
+      "LAMPLIGHT"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
