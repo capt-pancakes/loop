@@ -1,68 +1,68 @@
 {
-  "number": 154,
-  "date": "2026-12-07",
-  "id": "044ad27b1a3c",
+  "number": 155,
+  "date": "2026-12-08",
+  "id": "505bb02fb12f",
   "words": [
-    "FARM",
-    "HOUSE",
-    "WARE",
-    "HARD",
-    "WOOD",
-    "LAND"
+    "GROUND",
+    "WATER",
+    "MARK",
+    "LAND",
+    "HOME",
+    "WORK"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "FARM|HOUSE": [
+    "GROUND|WATER": [
       "comp",
-      "FARMHOUSE"
+      "GROUNDWATER"
     ],
-    "FARM|WARE": [
+    "GROUND|MARK": [
       "shar",
-      "HOUSE"
+      "WATER"
     ],
-    "FARM|WOOD": [
+    "GROUND|HOME": [
+      "shar",
+      "WORK"
+    ],
+    "GROUND|WORK": [
+      "comp",
+      "GROUNDWORK"
+    ],
+    "MARK|WATER": [
+      "comp",
+      "WATERMARK"
+    ],
+    "LAND|WATER": [
+      "shar",
+      "FALL"
+    ],
+    "WATER|WORK": [
+      "shar",
+      "GROUND"
+    ],
+    "LAND|MARK": [
+      "comp",
+      "LANDMARK"
+    ],
+    "HOME|MARK": [
       "shar",
       "LAND"
     ],
-    "FARM|LAND": [
-      "comp",
-      "FARMLAND"
-    ],
-    "HOUSE|WARE": [
-      "comp",
-      "WAREHOUSE"
-    ],
-    "HARD|HOUSE": [
+    "MARK|WORK": [
       "shar",
-      "WARE"
+      "BENCH"
     ],
-    "HOUSE|WOOD": [
-      "shar",
-      "DOG"
-    ],
-    "HOUSE|LAND": [
-      "shar",
-      "FARM"
-    ],
-    "HARD|WARE": [
+    "HOME|LAND": [
       "comp",
-      "HARDWARE"
+      "HOMELAND"
     ],
-    "WARE|WOOD": [
-      "shar",
-      "HARD"
-    ],
-    "HARD|WOOD": [
-      "comp",
-      "HARDWOOD"
-    ],
-    "HARD|LAND": [
+    "LAND|WORK": [
       "shar",
       "WOOD"
     ],
-    "LAND|WOOD": [
+    "HOME|WORK": [
       "comp",
-      "WOODLAND"
+      "HOMEWORK"
     ]
   },
   "meta": {

@@ -1,0 +1,68 @@
+{
+  "id": "3ee5fe63401f",
+  "words": [
+    "BLUE",
+    "GRASS",
+    "LAND",
+    "FALL",
+    "FOOT",
+    "PRINT"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BLUE|GRASS": [
+      "comp",
+      "BLUEGRASS"
+    ],
+    "BLUE|LAND": [
+      "shar",
+      "GRASS"
+    ],
+    "BLUE|FOOT": [
+      "shar",
+      "PRINT"
+    ],
+    "BLUE|PRINT": [
+      "comp",
+      "BLUEPRINT"
+    ],
+    "GRASS|LAND": [
+      "comp",
+      "GRASSLAND"
+    ],
+    "FALL|GRASS": [
+      "shar",
+      "LAND"
+    ],
+    "GRASS|PRINT": [
+      "shar",
+      "BLUE"
+    ],
+    "FALL|LAND": [
+      "comp",
+      "LANDFALL"
+    ],
+    "FOOT|LAND": [
+      "shar",
+      "FALL"
+    ],
+    "FALL|FOOT": [
+      "comp",
+      "FOOTFALL"
+    ],
+    "FALL|PRINT": [
+      "shar",
+      "OUT"
+    ],
+    "FOOT|PRINT": [
+      "comp",
+      "FOOTPRINT"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
