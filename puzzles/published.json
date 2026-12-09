@@ -1,5 +1,5 @@
 {
-  "nextNumber": 156,
+  "nextNumber": 157,
   "puzzles": [
     {
       "number": 1,
@@ -2014,6 +2014,19 @@
         "LAND",
         "HOME",
         "WORK"
+      ]
+    },
+    {
+      "number": 156,
+      "date": "2026-12-09",
+      "id": "2085c10ea0e2",
+      "words": [
+        "CHAIN",
+        "KEY",
+        "MAN",
+        "POWER",
+        "HORSE",
+        "SAW"
       ]
     }
   ]

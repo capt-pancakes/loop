@@ -1,0 +1,68 @@
+{
+  "id": "b866bb914d6e",
+  "words": [
+    "BULL",
+    "DOG",
+    "HOUSE",
+    "WHEEL",
+    "CHAIR",
+    "MAN"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BULL|DOG": [
+      "comp",
+      "BULLDOG"
+    ],
+    "BULL|HOUSE": [
+      "shar",
+      "DOG"
+    ],
+    "BULL|MAN": [
+      "shar",
+      "FROG"
+    ],
+    "DOG|HOUSE": [
+      "comp",
+      "DOGHOUSE"
+    ],
+    "DOG|WHEEL": [
+      "shar",
+      "HOUSE"
+    ],
+    "DOG|MAN": [
+      "shar",
+      "WATCH"
+    ],
+    "HOUSE|WHEEL": [
+      "comp",
+      "WHEELHOUSE"
+    ],
+    "CHAIR|HOUSE": [
+      "shar",
+      "WHEEL"
+    ],
+    "HOUSE|MAN": [
+      "shar",
+      "FIRE"
+    ],
+    "CHAIR|WHEEL": [
+      "comp",
+      "WHEELCHAIR"
+    ],
+    "MAN|WHEEL": [
+      "shar",
+      "CHAIR"
+    ],
+    "CHAIR|MAN": [
+      "comp",
+      "CHAIRMAN"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}

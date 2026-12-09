@@ -1,74 +1,62 @@
 {
-  "number": 155,
-  "date": "2026-12-08",
-  "id": "505bb02fb12f",
+  "number": 156,
+  "date": "2026-12-09",
+  "id": "2085c10ea0e2",
   "words": [
-    "GROUND",
-    "WATER",
-    "MARK",
-    "LAND",
-    "HOME",
-    "WORK"
+    "CHAIN",
+    "KEY",
+    "MAN",
+    "POWER",
+    "HORSE",
+    "SAW"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "GROUND|WATER": [
+    "CHAIN|KEY": [
       "comp",
-      "GROUNDWATER"
+      "KEYCHAIN"
     ],
-    "GROUND|MARK": [
+    "CHAIN|HORSE": [
       "shar",
-      "WATER"
+      "SAW"
     ],
-    "GROUND|HOME": [
-      "shar",
-      "WORK"
-    ],
-    "GROUND|WORK": [
+    "CHAIN|SAW": [
       "comp",
-      "GROUNDWORK"
+      "CHAINSAW"
     ],
-    "MARK|WATER": [
+    "KEY|MAN": [
+      "shar",
+      "HOLE"
+    ],
+    "KEY|SAW": [
+      "shar",
+      "CHAIN"
+    ],
+    "MAN|POWER": [
       "comp",
-      "WATERMARK"
+      "MANPOWER"
     ],
-    "LAND|WATER": [
+    "HORSE|MAN": [
       "shar",
-      "FALL"
+      "POWER"
     ],
-    "WATER|WORK": [
-      "shar",
-      "GROUND"
-    ],
-    "LAND|MARK": [
+    "HORSE|POWER": [
       "comp",
-      "LANDMARK"
+      "HORSEPOWER"
     ],
-    "HOME|MARK": [
+    "POWER|SAW": [
       "shar",
-      "LAND"
+      "HORSE"
     ],
-    "MARK|WORK": [
-      "shar",
-      "BENCH"
-    ],
-    "HOME|LAND": [
+    "HORSE|SAW": [
       "comp",
-      "HOMELAND"
-    ],
-    "LAND|WORK": [
-      "shar",
-      "WOOD"
-    ],
-    "HOME|WORK": [
-      "comp",
-      "HOMEWORK"
+      "SAWHORSE"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 6,
-    "shar": 0,
-    "score": 44
+    "comp": 5,
+    "shar": 1,
+    "score": 41
   }
 }
