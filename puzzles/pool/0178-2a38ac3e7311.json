@@ -1,0 +1,64 @@
+{
+  "id": "2a38ac3e7311",
+  "words": [
+    "BAR",
+    "BELL",
+    "COW",
+    "HIDE",
+    "LINE",
+    "SIDE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BAR|BELL": [
+      "comp",
+      "BARBELL"
+    ],
+    "BAR|COW": [
+      "shar",
+      "BELL"
+    ],
+    "BAR|LINE": [
+      "shar",
+      "SIDE"
+    ],
+    "BAR|SIDE": [
+      "comp",
+      "SIDEBAR"
+    ],
+    "BELL|COW": [
+      "comp",
+      "COWBELL"
+    ],
+    "BELL|HIDE": [
+      "shar",
+      "COW"
+    ],
+    "BELL|SIDE": [
+      "shar",
+      "BAR"
+    ],
+    "COW|HIDE": [
+      "comp",
+      "COWHIDE"
+    ],
+    "HIDE|LINE": [
+      "shar",
+      "OUT"
+    ],
+    "HIDE|SIDE": [
+      "shar",
+      "OUT"
+    ],
+    "LINE|SIDE": [
+      "comp",
+      "SIDELINE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
