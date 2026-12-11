@@ -1,64 +1,60 @@
 {
-  "number": 157,
-  "date": "2026-12-10",
-  "id": "043ec4f8c600",
+  "number": 158,
+  "date": "2026-12-11",
+  "id": "849b7b402fe2",
   "words": [
-    "CROSS",
-    "FIRE",
-    "MAN",
-    "POST",
-    "SIDE",
-    "WALK"
+    "KEY",
+    "RING",
+    "SEA",
+    "PORT",
+    "PASS",
+    "WORD"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "CROSS|FIRE": [
+    "KEY|RING": [
       "comp",
-      "CROSSFIRE"
+      "KEYRING"
     ],
-    "CROSS|MAN": [
+    "KEY|PORT": [
       "shar",
-      "FIRE"
+      "HOLE"
     ],
-    "CROSS|SIDE": [
+    "KEY|PASS": [
       "shar",
-      "ROAD"
+      "WORD"
     ],
-    "CROSS|WALK": [
+    "KEY|WORD": [
       "comp",
-      "CROSSWALK"
+      "KEYWORD"
     ],
-    "FIRE|MAN": [
+    "RING|SEA": [
+      "shar",
+      "SIDE"
+    ],
+    "RING|WORD": [
+      "shar",
+      "KEY"
+    ],
+    "PORT|SEA": [
       "comp",
-      "FIREMAN"
+      "SEAPORT"
     ],
-    "FIRE|POST": [
+    "PASS|SEA": [
       "shar",
-      "MAN"
+      "PORT"
     ],
-    "FIRE|SIDE": [
-      "shar",
-      "BACK"
-    ],
-    "FIRE|WALK": [
-      "shar",
-      "CROSS"
-    ],
-    "MAN|POST": [
+    "PASS|PORT": [
       "comp",
-      "POSTMAN"
+      "PASSPORT"
     ],
-    "MAN|SIDE": [
+    "PORT|WORD": [
       "shar",
-      "SHOW"
+      "PASS"
     ],
-    "POST|SIDE": [
-      "shar",
-      "OUT"
-    ],
-    "SIDE|WALK": [
+    "PASS|WORD": [
       "comp",
-      "SIDEWALK"
+      "PASSWORD"
     ]
   },
   "meta": {

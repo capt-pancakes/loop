@@ -1,5 +1,5 @@
 {
-  "nextNumber": 158,
+  "nextNumber": 159,
   "puzzles": [
     {
       "number": 1,
@@ -2040,6 +2040,19 @@
         "POST",
         "SIDE",
         "WALK"
+      ]
+    },
+    {
+      "number": 158,
+      "date": "2026-12-11",
+      "id": "849b7b402fe2",
+      "words": [
+        "KEY",
+        "RING",
+        "SEA",
+        "PORT",
+        "PASS",
+        "WORD"
       ]
     }
   ]

@@ -1,0 +1,64 @@
+{
+  "id": "d816f7435105",
+  "words": [
+    "ACHE",
+    "EAR",
+    "BOOK",
+    "HAND",
+    "PICK",
+    "TOOTH"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "ACHE|EAR": [
+      "comp",
+      "EARACHE"
+    ],
+    "ACHE|HAND": [
+      "shar",
+      "BACK"
+    ],
+    "ACHE|PICK": [
+      "shar",
+      "TOOTH"
+    ],
+    "ACHE|TOOTH": [
+      "comp",
+      "TOOTHACHE"
+    ],
+    "BOOK|EAR": [
+      "shar",
+      "WORM"
+    ],
+    "EAR|TOOTH": [
+      "shar",
+      "ACHE"
+    ],
+    "BOOK|HAND": [
+      "comp",
+      "HANDBOOK"
+    ],
+    "BOOK|PICK": [
+      "shar",
+      "POCKET"
+    ],
+    "HAND|PICK": [
+      "comp",
+      "HANDPICK"
+    ],
+    "HAND|TOOTH": [
+      "shar",
+      "PICK"
+    ],
+    "PICK|TOOTH": [
+      "comp",
+      "TOOTHPICK"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
