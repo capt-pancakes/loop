@@ -1,66 +1,58 @@
 {
-  "number": 158,
-  "date": "2026-12-11",
-  "id": "849b7b402fe2",
+  "number": 159,
+  "date": "2026-12-12",
+  "id": "174952938541",
   "words": [
-    "KEY",
-    "RING",
-    "SEA",
-    "PORT",
-    "PASS",
-    "WORD"
+    "BLUE",
+    "COW",
+    "HIDE",
+    "STAND",
+    "NEWS",
+    "PRINT"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "KEY|RING": [
+    "BLUE|COW": [
+      "shar",
+      "BELL"
+    ],
+    "BLUE|NEWS": [
+      "shar",
+      "PRINT"
+    ],
+    "BLUE|PRINT": [
       "comp",
-      "KEYRING"
+      "BLUEPRINT"
     ],
-    "KEY|PORT": [
-      "shar",
-      "HOLE"
-    ],
-    "KEY|PASS": [
-      "shar",
-      "WORD"
-    ],
-    "KEY|WORD": [
+    "COW|HIDE": [
       "comp",
-      "KEYWORD"
+      "COWHIDE"
     ],
-    "RING|SEA": [
+    "HIDE|STAND": [
       "shar",
-      "SIDE"
+      "OUT"
     ],
-    "RING|WORD": [
+    "HIDE|PRINT": [
       "shar",
-      "KEY"
+      "OUT"
     ],
-    "PORT|SEA": [
+    "NEWS|STAND": [
       "comp",
-      "SEAPORT"
+      "NEWSSTAND"
     ],
-    "PASS|SEA": [
+    "PRINT|STAND": [
       "shar",
-      "PORT"
+      "OUT"
     ],
-    "PASS|PORT": [
+    "NEWS|PRINT": [
       "comp",
-      "PASSPORT"
-    ],
-    "PORT|WORD": [
-      "shar",
-      "PASS"
-    ],
-    "PASS|WORD": [
-      "comp",
-      "PASSWORD"
+      "NEWSPRINT"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 36
   }
 }

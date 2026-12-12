@@ -1,0 +1,60 @@
+{
+  "id": "7c21488af2eb",
+  "words": [
+    "DARK",
+    "LEG",
+    "WORK",
+    "FIRE",
+    "MAN",
+    "SHOW"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "DARK|LEG": [
+      "shar",
+      "ROOM"
+    ],
+    "DARK|SHOW": [
+      "shar",
+      "ROOM"
+    ],
+    "LEG|WORK": [
+      "comp",
+      "LEGWORK"
+    ],
+    "FIRE|LEG": [
+      "shar",
+      "WORK"
+    ],
+    "LEG|SHOW": [
+      "shar",
+      "ROOM"
+    ],
+    "FIRE|WORK": [
+      "comp",
+      "FIREWORK"
+    ],
+    "MAN|WORK": [
+      "shar",
+      "FIRE"
+    ],
+    "FIRE|MAN": [
+      "comp",
+      "FIREMAN"
+    ],
+    "FIRE|SHOW": [
+      "shar",
+      "MAN"
+    ],
+    "MAN|SHOW": [
+      "comp",
+      "SHOWMAN"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 37
+  }
+}

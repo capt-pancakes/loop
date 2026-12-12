@@ -1,5 +1,5 @@
 {
-  "nextNumber": 159,
+  "nextNumber": 160,
   "puzzles": [
     {
       "number": 1,
@@ -2053,6 +2053,19 @@
         "PORT",
         "PASS",
         "WORD"
+      ]
+    },
+    {
+      "number": 159,
+      "date": "2026-12-12",
+      "id": "174952938541",
+      "words": [
+        "BLUE",
+        "COW",
+        "HIDE",
+        "STAND",
+        "NEWS",
+        "PRINT"
       ]
     }
   ]
