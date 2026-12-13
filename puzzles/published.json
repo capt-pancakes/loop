@@ -1,5 +1,5 @@
 {
-  "nextNumber": 160,
+  "nextNumber": 161,
   "puzzles": [
     {
       "number": 1,
@@ -2066,6 +2066,19 @@
         "STAND",
         "NEWS",
         "PRINT"
+      ]
+    },
+    {
+      "number": 160,
+      "date": "2026-12-13",
+      "id": "1824b7cfa8f1",
+      "words": [
+        "AFTER",
+        "GLOW",
+        "WORM",
+        "HOLE",
+        "PIN",
+        "STYLE"
       ]
     }
   ]

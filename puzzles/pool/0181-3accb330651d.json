@@ -1,0 +1,64 @@
+{
+  "id": "3accb330651d",
+  "words": [
+    "BOARD",
+    "CAKE",
+    "CUP",
+    "TEA",
+    "HOLE",
+    "KEY"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BOARD|CAKE": [
+      "shar",
+      "WALK"
+    ],
+    "BOARD|CUP": [
+      "comp",
+      "CUPBOARD"
+    ],
+    "BOARD|TEA": [
+      "shar",
+      "CUP"
+    ],
+    "BOARD|HOLE": [
+      "shar",
+      "KEY"
+    ],
+    "BOARD|KEY": [
+      "comp",
+      "KEYBOARD"
+    ],
+    "CAKE|CUP": [
+      "comp",
+      "CUPCAKE"
+    ],
+    "CAKE|TEA": [
+      "shar",
+      "CUP"
+    ],
+    "CUP|TEA": [
+      "comp",
+      "TEACUP"
+    ],
+    "CUP|KEY": [
+      "shar",
+      "BOARD"
+    ],
+    "HOLE|TEA": [
+      "shar",
+      "POT"
+    ],
+    "HOLE|KEY": [
+      "comp",
+      "KEYHOLE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

@@ -1,52 +1,52 @@
 {
-  "number": 159,
-  "date": "2026-12-12",
-  "id": "174952938541",
+  "number": 160,
+  "date": "2026-12-13",
+  "id": "1824b7cfa8f1",
   "words": [
-    "BLUE",
-    "COW",
-    "HIDE",
-    "STAND",
-    "NEWS",
-    "PRINT"
+    "AFTER",
+    "GLOW",
+    "WORM",
+    "HOLE",
+    "PIN",
+    "STYLE"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BLUE|COW": [
-      "shar",
-      "BELL"
-    ],
-    "BLUE|NEWS": [
-      "shar",
-      "PRINT"
-    ],
-    "BLUE|PRINT": [
+    "AFTER|GLOW": [
       "comp",
-      "BLUEPRINT"
+      "AFTERGLOW"
     ],
-    "COW|HIDE": [
-      "comp",
-      "COWHIDE"
-    ],
-    "HIDE|STAND": [
+    "AFTER|WORM": [
       "shar",
-      "OUT"
+      "GLOW"
     ],
-    "HIDE|PRINT": [
+    "AFTER|STYLE": [
       "shar",
-      "OUT"
+      "LIFE"
     ],
-    "NEWS|STAND": [
+    "GLOW|WORM": [
       "comp",
-      "NEWSSTAND"
+      "GLOWWORM"
     ],
-    "PRINT|STAND": [
+    "GLOW|HOLE": [
       "shar",
-      "OUT"
+      "WORM"
     ],
-    "NEWS|PRINT": [
+    "HOLE|WORM": [
       "comp",
-      "NEWSPRINT"
+      "WORMHOLE"
+    ],
+    "PIN|WORM": [
+      "shar",
+      "HOLE"
+    ],
+    "HOLE|PIN": [
+      "comp",
+      "PINHOLE"
+    ],
+    "PIN|STYLE": [
+      "shar",
+      "HAIR"
     ]
   },
   "meta": {
