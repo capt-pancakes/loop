@@ -1,0 +1,72 @@
+{
+  "id": "de179eb7afc9",
+  "words": [
+    "CROSS",
+    "WALK",
+    "MOON",
+    "STONE",
+    "KEY",
+    "WORD"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "CROSS|WALK": [
+      "comp",
+      "CROSSWALK"
+    ],
+    "CROSS|MOON": [
+      "shar",
+      "WALK"
+    ],
+    "CROSS|KEY": [
+      "shar",
+      "WORD"
+    ],
+    "CROSS|WORD": [
+      "comp",
+      "CROSSWORD"
+    ],
+    "MOON|WALK": [
+      "comp",
+      "MOONWALK"
+    ],
+    "STONE|WALK": [
+      "shar",
+      "MOON"
+    ],
+    "KEY|WALK": [
+      "shar",
+      "BOARD"
+    ],
+    "WALK|WORD": [
+      "shar",
+      "CROSS"
+    ],
+    "MOON|STONE": [
+      "comp",
+      "MOONSTONE"
+    ],
+    "KEY|MOON": [
+      "shar",
+      "STONE"
+    ],
+    "KEY|STONE": [
+      "comp",
+      "KEYSTONE"
+    ],
+    "STONE|WORD": [
+      "shar",
+      "KEY"
+    ],
+    "KEY|WORD": [
+      "comp",
+      "KEYWORD"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 45
+  }
+}

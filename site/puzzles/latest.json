@@ -1,58 +1,70 @@
 {
-  "number": 160,
-  "date": "2026-12-13",
-  "id": "1824b7cfa8f1",
+  "number": 161,
+  "date": "2026-12-14",
+  "id": "015e7a3e86ef",
   "words": [
-    "AFTER",
-    "GLOW",
-    "WORM",
-    "HOLE",
-    "PIN",
-    "STYLE"
+    "CUT",
+    "SHORT",
+    "STOP",
+    "WATCH",
+    "DOG",
+    "WOOD"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "AFTER|GLOW": [
+    "CUT|SHORT": [
       "comp",
-      "AFTERGLOW"
+      "SHORTCUT"
     ],
-    "AFTER|WORM": [
+    "CUT|STOP": [
       "shar",
-      "GLOW"
+      "BACK"
     ],
-    "AFTER|STYLE": [
+    "CUT|DOG": [
       "shar",
-      "LIFE"
+      "UNDER"
     ],
-    "GLOW|WORM": [
+    "CUT|WOOD": [
       "comp",
-      "GLOWWORM"
+      "WOODCUT"
     ],
-    "GLOW|HOLE": [
-      "shar",
-      "WORM"
-    ],
-    "HOLE|WORM": [
+    "SHORT|STOP": [
       "comp",
-      "WORMHOLE"
+      "SHORTSTOP"
     ],
-    "PIN|WORM": [
+    "SHORT|WATCH": [
       "shar",
-      "HOLE"
+      "STOP"
     ],
-    "HOLE|PIN": [
+    "SHORT|WOOD": [
+      "shar",
+      "CUT"
+    ],
+    "STOP|WATCH": [
       "comp",
-      "PINHOLE"
+      "STOPWATCH"
     ],
-    "PIN|STYLE": [
+    "DOG|STOP": [
       "shar",
-      "HAIR"
+      "WATCH"
+    ],
+    "DOG|WATCH": [
+      "comp",
+      "WATCHDOG"
+    ],
+    "WATCH|WOOD": [
+      "shar",
+      "DOG"
+    ],
+    "DOG|WOOD": [
+      "comp",
+      "DOGWOOD"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 4,
-    "shar": 2,
-    "score": 36
+    "comp": 6,
+    "shar": 0,
+    "score": 44
   }
 }

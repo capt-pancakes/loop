@@ -1,5 +1,5 @@
 {
-  "nextNumber": 161,
+  "nextNumber": 162,
   "puzzles": [
     {
       "number": 1,
@@ -2079,6 +2079,19 @@
         "HOLE",
         "PIN",
         "STYLE"
+      ]
+    },
+    {
+      "number": 161,
+      "date": "2026-12-14",
+      "id": "015e7a3e86ef",
+      "words": [
+        "CUT",
+        "SHORT",
+        "STOP",
+        "WATCH",
+        "DOG",
+        "WOOD"
       ]
     }
   ]
