@@ -1,5 +1,5 @@
 {
-  "nextNumber": 162,
+  "nextNumber": 163,
   "puzzles": [
     {
       "number": 1,
@@ -2092,6 +2092,19 @@
         "WATCH",
         "DOG",
         "WOOD"
+      ]
+    },
+    {
+      "number": 162,
+      "date": "2026-12-16",
+      "id": "c5f5ea72e0ec",
+      "words": [
+        "FISH",
+        "NET",
+        "WORK",
+        "HOME",
+        "SICK",
+        "SEA"
       ]
     }
   ]

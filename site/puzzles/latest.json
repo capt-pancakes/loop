@@ -1,70 +1,66 @@
 {
-  "number": 161,
-  "date": "2026-12-14",
-  "id": "015e7a3e86ef",
+  "number": 162,
+  "date": "2026-12-16",
+  "id": "c5f5ea72e0ec",
   "words": [
-    "CUT",
-    "SHORT",
-    "STOP",
-    "WATCH",
-    "DOG",
-    "WOOD"
+    "FISH",
+    "NET",
+    "WORK",
+    "HOME",
+    "SICK",
+    "SEA"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "CUT|SHORT": [
+    "FISH|NET": [
       "comp",
-      "SHORTCUT"
+      "FISHNET"
     ],
-    "CUT|STOP": [
+    "FISH|WORK": [
       "shar",
-      "BACK"
+      "NET"
     ],
-    "CUT|DOG": [
+    "FISH|SEA": [
       "shar",
-      "UNDER"
+      "SHELL"
     ],
-    "CUT|WOOD": [
+    "NET|WORK": [
       "comp",
-      "WOODCUT"
+      "NETWORK"
     ],
-    "SHORT|STOP": [
-      "comp",
-      "SHORTSTOP"
-    ],
-    "SHORT|WATCH": [
+    "HOME|NET": [
       "shar",
-      "STOP"
+      "WORK"
     ],
-    "SHORT|WOOD": [
-      "shar",
-      "CUT"
-    ],
-    "STOP|WATCH": [
+    "HOME|WORK": [
       "comp",
-      "STOPWATCH"
+      "HOMEWORK"
     ],
-    "DOG|STOP": [
+    "SICK|WORK": [
       "shar",
-      "WATCH"
+      "HOME"
     ],
-    "DOG|WATCH": [
-      "comp",
-      "WATCHDOG"
-    ],
-    "WATCH|WOOD": [
+    "SEA|WORK": [
       "shar",
-      "DOG"
+      "HORSE"
     ],
-    "DOG|WOOD": [
+    "HOME|SICK": [
       "comp",
-      "DOGWOOD"
+      "HOMESICK"
+    ],
+    "HOME|SEA": [
+      "shar",
+      "SICK"
+    ],
+    "SEA|SICK": [
+      "comp",
+      "SEASICK"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 6,
-    "shar": 0,
-    "score": 44
+    "comp": 5,
+    "shar": 1,
+    "score": 41
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "0e6fb1e20e19",
+  "words": [
+    "LAW",
+    "MAKER",
+    "SHOE",
+    "RACE",
+    "TRACK",
+    "SUIT"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "LAW|MAKER": [
+      "comp",
+      "LAWMAKER"
+    ],
+    "LAW|SHOE": [
+      "shar",
+      "MAKER"
+    ],
+    "LAW|TRACK": [
+      "shar",
+      "SUIT"
+    ],
+    "LAW|SUIT": [
+      "comp",
+      "LAWSUIT"
+    ],
+    "MAKER|SHOE": [
+      "comp",
+      "SHOEMAKER"
+    ],
+    "MAKER|SUIT": [
+      "shar",
+      "LAW"
+    ],
+    "RACE|SHOE": [
+      "shar",
+      "HORSE"
+    ],
+    "RACE|TRACK": [
+      "comp",
+      "RACETRACK"
+    ],
+    "RACE|SUIT": [
+      "shar",
+      "TRACK"
+    ],
+    "SUIT|TRACK": [
+      "comp",
+      "TRACKSUIT"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 40
+  }
+}
