@@ -1,0 +1,64 @@
+{
+  "id": "bcf767e7acf1",
+  "words": [
+    "BULL",
+    "DOG",
+    "WOOD",
+    "FIRE",
+    "GREEN",
+    "HORN"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BULL|DOG": [
+      "comp",
+      "BULLDOG"
+    ],
+    "BULL|WOOD": [
+      "shar",
+      "DOG"
+    ],
+    "BULL|GREEN": [
+      "shar",
+      "HORN"
+    ],
+    "BULL|HORN": [
+      "comp",
+      "BULLHORN"
+    ],
+    "DOG|WOOD": [
+      "comp",
+      "DOGWOOD"
+    ],
+    "DOG|FIRE": [
+      "shar",
+      "HOUSE"
+    ],
+    "DOG|GREEN": [
+      "shar",
+      "HOUSE"
+    ],
+    "DOG|HORN": [
+      "shar",
+      "BULL"
+    ],
+    "FIRE|WOOD": [
+      "comp",
+      "FIREWOOD"
+    ],
+    "FIRE|GREEN": [
+      "shar",
+      "HOUSE"
+    ],
+    "GREEN|HORN": [
+      "comp",
+      "GREENHORN"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
