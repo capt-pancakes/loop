@@ -1,56 +1,56 @@
 {
-  "number": 163,
-  "date": "2026-12-17",
-  "id": "38215df71d3d",
+  "number": 164,
+  "date": "2026-12-18",
+  "id": "6237d75669be",
   "words": [
-    "BLOCK",
-    "ROAD",
-    "CROSS",
-    "FIRE",
-    "WILD",
-    "SUN"
+    "EAR",
+    "PHONE",
+    "HEAD",
+    "LINE",
+    "GUIDE",
+    "WORM"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BLOCK|ROAD": [
+    "EAR|PHONE": [
       "comp",
-      "ROADBLOCK"
+      "EARPHONE"
     ],
-    "BLOCK|CROSS": [
+    "EAR|HEAD": [
       "shar",
-      "ROAD"
+      "ACHE"
     ],
-    "BLOCK|SUN": [
+    "EAR|WORM": [
       "comp",
-      "SUNBLOCK"
+      "EARWORM"
     ],
-    "CROSS|ROAD": [
+    "HEAD|PHONE": [
       "comp",
-      "CROSSROAD"
+      "HEADPHONE"
     ],
-    "FIRE|ROAD": [
+    "LINE|PHONE": [
       "shar",
-      "CROSS"
+      "HEAD"
     ],
-    "ROAD|SUN": [
+    "PHONE|WORM": [
       "shar",
-      "BLOCK"
+      "EAR"
     ],
-    "CROSS|FIRE": [
+    "HEAD|LINE": [
       "comp",
-      "CROSSFIRE"
+      "HEADLINE"
     ],
-    "CROSS|WILD": [
+    "GUIDE|HEAD": [
       "shar",
-      "FIRE"
+      "LINE"
     ],
-    "FIRE|WILD": [
+    "GUIDE|LINE": [
       "comp",
-      "WILDFIRE"
+      "GUIDELINE"
     ],
-    "SUN|WILD": [
+    "GUIDE|WORM": [
       "shar",
-      "FLOWER"
+      "BOOK"
     ]
   },
   "meta": {

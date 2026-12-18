@@ -1,0 +1,64 @@
+{
+  "id": "027de53dac44",
+  "words": [
+    "CAST",
+    "LINE",
+    "HEAD",
+    "REST",
+    "ROOM",
+    "NEWS"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "CAST|LINE": [
+      "shar",
+      "OUT"
+    ],
+    "CAST|ROOM": [
+      "shar",
+      "NEWS"
+    ],
+    "CAST|NEWS": [
+      "comp",
+      "NEWSCAST"
+    ],
+    "HEAD|LINE": [
+      "comp",
+      "HEADLINE"
+    ],
+    "LINE|REST": [
+      "shar",
+      "HEAD"
+    ],
+    "HEAD|REST": [
+      "comp",
+      "HEADREST"
+    ],
+    "HEAD|ROOM": [
+      "shar",
+      "REST"
+    ],
+    "HEAD|NEWS": [
+      "shar",
+      "LETTER"
+    ],
+    "REST|ROOM": [
+      "comp",
+      "RESTROOM"
+    ],
+    "NEWS|REST": [
+      "shar",
+      "ROOM"
+    ],
+    "NEWS|ROOM": [
+      "comp",
+      "NEWSROOM"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 40
+  }
+}
