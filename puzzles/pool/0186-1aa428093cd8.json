@@ -1,0 +1,56 @@
+{
+  "id": "1aa428093cd8",
+  "words": [
+    "BUZZ",
+    "HORSE",
+    "SEA",
+    "ROAD",
+    "CROSS",
+    "WORD"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BUZZ|HORSE": [
+      "shar",
+      "SAW"
+    ],
+    "BUZZ|CROSS": [
+      "shar",
+      "WORD"
+    ],
+    "BUZZ|WORD": [
+      "comp",
+      "BUZZWORD"
+    ],
+    "HORSE|SEA": [
+      "comp",
+      "SEAHORSE"
+    ],
+    "HORSE|WORD": [
+      "shar",
+      "PLAY"
+    ],
+    "ROAD|SEA": [
+      "shar",
+      "SIDE"
+    ],
+    "CROSS|ROAD": [
+      "comp",
+      "CROSSROAD"
+    ],
+    "ROAD|WORD": [
+      "shar",
+      "CROSS"
+    ],
+    "CROSS|WORD": [
+      "comp",
+      "CROSSWORD"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

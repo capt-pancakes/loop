@@ -1,5 +1,5 @@
 {
-  "nextNumber": 165,
+  "nextNumber": 166,
   "puzzles": [
     {
       "number": 1,
@@ -2131,6 +2131,19 @@
         "LINE",
         "GUIDE",
         "WORM"
+      ]
+    },
+    {
+      "number": 165,
+      "date": "2026-12-19",
+      "id": "161652aa41c2",
+      "words": [
+        "CAST",
+        "DOOR",
+        "HOUSE",
+        "FLY",
+        "PAPER",
+        "NEWS"
       ]
     }
   ]

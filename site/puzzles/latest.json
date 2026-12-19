@@ -1,62 +1,66 @@
 {
-  "number": 164,
-  "date": "2026-12-18",
-  "id": "6237d75669be",
+  "number": 165,
+  "date": "2026-12-19",
+  "id": "161652aa41c2",
   "words": [
-    "EAR",
-    "PHONE",
-    "HEAD",
-    "LINE",
-    "GUIDE",
-    "WORM"
+    "CAST",
+    "DOOR",
+    "HOUSE",
+    "FLY",
+    "PAPER",
+    "NEWS"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "EAR|PHONE": [
-      "comp",
-      "EARPHONE"
-    ],
-    "EAR|HEAD": [
+    "CAST|DOOR": [
       "shar",
-      "ACHE"
+      "OUT"
     ],
-    "EAR|WORM": [
-      "comp",
-      "EARWORM"
-    ],
-    "HEAD|PHONE": [
-      "comp",
-      "HEADPHONE"
-    ],
-    "LINE|PHONE": [
+    "CAST|HOUSE": [
       "shar",
-      "HEAD"
+      "OUT"
     ],
-    "PHONE|WORM": [
+    "CAST|PAPER": [
       "shar",
-      "EAR"
+      "NEWS"
     ],
-    "HEAD|LINE": [
+    "CAST|NEWS": [
       "comp",
-      "HEADLINE"
+      "NEWSCAST"
     ],
-    "GUIDE|HEAD": [
+    "DOOR|HOUSE": [
       "shar",
-      "LINE"
+      "OUT"
     ],
-    "GUIDE|LINE": [
+    "DOOR|PAPER": [
+      "shar",
+      "BACK"
+    ],
+    "FLY|HOUSE": [
       "comp",
-      "GUIDELINE"
+      "HOUSEFLY"
     ],
-    "GUIDE|WORM": [
+    "HOUSE|PAPER": [
       "shar",
-      "BOOK"
+      "WORK"
+    ],
+    "FLY|PAPER": [
+      "comp",
+      "FLYPAPER"
+    ],
+    "FLY|NEWS": [
+      "shar",
+      "PAPER"
+    ],
+    "NEWS|PAPER": [
+      "comp",
+      "NEWSPAPER"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 36
   }
 }
