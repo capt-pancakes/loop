@@ -1,60 +1,52 @@
 {
-  "number": 165,
-  "date": "2026-12-19",
-  "id": "161652aa41c2",
+  "number": 166,
+  "date": "2026-12-20",
+  "id": "0228650edb48",
   "words": [
-    "CAST",
-    "DOOR",
-    "HOUSE",
-    "FLY",
-    "PAPER",
-    "NEWS"
+    "FARE",
+    "MAIL",
+    "LIST",
+    "PLAY",
+    "TIME",
+    "WAR"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "CAST|DOOR": [
+    "FARE|MAIL": [
       "shar",
-      "OUT"
+      "AIR"
     ],
-    "CAST|HOUSE": [
+    "FARE|TIME": [
       "shar",
-      "OUT"
+      "WAR"
     ],
-    "CAST|PAPER": [
-      "shar",
-      "NEWS"
-    ],
-    "CAST|NEWS": [
+    "FARE|WAR": [
       "comp",
-      "NEWSCAST"
+      "WARFARE"
     ],
-    "DOOR|HOUSE": [
+    "LIST|MAIL": [
       "shar",
-      "OUT"
+      "BLACK"
     ],
-    "DOOR|PAPER": [
-      "shar",
-      "BACK"
-    ],
-    "FLY|HOUSE": [
+    "LIST|PLAY": [
       "comp",
-      "HOUSEFLY"
+      "PLAYLIST"
     ],
-    "HOUSE|PAPER": [
+    "LIST|TIME": [
       "shar",
-      "WORK"
+      "PLAY"
     ],
-    "FLY|PAPER": [
+    "PLAY|TIME": [
       "comp",
-      "FLYPAPER"
+      "PLAYTIME"
     ],
-    "FLY|NEWS": [
+    "PLAY|WAR": [
       "shar",
-      "PAPER"
+      "TIME"
     ],
-    "NEWS|PAPER": [
+    "TIME|WAR": [
       "comp",
-      "NEWSPAPER"
+      "WARTIME"
     ]
   },
   "meta": {

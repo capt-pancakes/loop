@@ -1,5 +1,5 @@
 {
-  "nextNumber": 166,
+  "nextNumber": 167,
   "puzzles": [
     {
       "number": 1,
@@ -2144,6 +2144,19 @@
         "FLY",
         "PAPER",
         "NEWS"
+      ]
+    },
+    {
+      "number": 166,
+      "date": "2026-12-20",
+      "id": "0228650edb48",
+      "words": [
+        "FARE",
+        "MAIL",
+        "LIST",
+        "PLAY",
+        "TIME",
+        "WAR"
       ]
     }
   ]

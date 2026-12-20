@@ -1,0 +1,56 @@
+{
+  "id": "0d7ded480a46",
+  "words": [
+    "AFTER",
+    "GLOW",
+    "RING",
+    "SHOW",
+    "TIME",
+    "LIFE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "AFTER|GLOW": [
+      "comp",
+      "AFTERGLOW"
+    ],
+    "AFTER|TIME": [
+      "shar",
+      "LIFE"
+    ],
+    "AFTER|LIFE": [
+      "comp",
+      "AFTERLIFE"
+    ],
+    "GLOW|RING": [
+      "shar",
+      "WORM"
+    ],
+    "GLOW|LIFE": [
+      "shar",
+      "AFTER"
+    ],
+    "RING|SHOW": [
+      "shar",
+      "SIDE"
+    ],
+    "SHOW|TIME": [
+      "comp",
+      "SHOWTIME"
+    ],
+    "LIFE|SHOW": [
+      "shar",
+      "BOAT"
+    ],
+    "LIFE|TIME": [
+      "comp",
+      "LIFETIME"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}
