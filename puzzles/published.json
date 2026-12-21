@@ -1,5 +1,5 @@
 {
-  "nextNumber": 167,
+  "nextNumber": 168,
   "puzzles": [
     {
       "number": 1,
@@ -2157,6 +2157,19 @@
         "PLAY",
         "TIME",
         "WAR"
+      ]
+    },
+    {
+      "number": 167,
+      "date": "2026-12-21",
+      "id": "66d9b5739a7c",
+      "words": [
+        "DOOR",
+        "STEP",
+        "SIDE",
+        "ROAD",
+        "RAIL",
+        "WAY"
       ]
     }
   ]

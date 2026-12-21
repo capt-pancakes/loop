@@ -1,58 +1,74 @@
 {
-  "number": 166,
-  "date": "2026-12-20",
-  "id": "0228650edb48",
+  "number": 167,
+  "date": "2026-12-21",
+  "id": "66d9b5739a7c",
   "words": [
-    "FARE",
-    "MAIL",
-    "LIST",
-    "PLAY",
-    "TIME",
-    "WAR"
+    "DOOR",
+    "STEP",
+    "SIDE",
+    "ROAD",
+    "RAIL",
+    "WAY"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "FARE|MAIL": [
-      "shar",
-      "AIR"
-    ],
-    "FARE|TIME": [
-      "shar",
-      "WAR"
-    ],
-    "FARE|WAR": [
+    "DOOR|STEP": [
       "comp",
-      "WARFARE"
+      "DOORSTEP"
     ],
-    "LIST|MAIL": [
+    "DOOR|SIDE": [
       "shar",
-      "BLACK"
+      "BACK"
     ],
-    "LIST|PLAY": [
-      "comp",
-      "PLAYLIST"
-    ],
-    "LIST|TIME": [
+    "DOOR|RAIL": [
       "shar",
-      "PLAY"
+      "WAY"
     ],
-    "PLAY|TIME": [
+    "DOOR|WAY": [
       "comp",
-      "PLAYTIME"
+      "DOORWAY"
     ],
-    "PLAY|WAR": [
+    "SIDE|STEP": [
+      "comp",
+      "SIDESTEP"
+    ],
+    "ROAD|STEP": [
       "shar",
-      "TIME"
+      "SIDE"
     ],
-    "TIME|WAR": [
+    "STEP|WAY": [
+      "shar",
+      "DOOR"
+    ],
+    "ROAD|SIDE": [
       "comp",
-      "WARTIME"
+      "ROADSIDE"
+    ],
+    "RAIL|SIDE": [
+      "shar",
+      "ROAD"
+    ],
+    "SIDE|WAY": [
+      "shar",
+      "WALK"
+    ],
+    "RAIL|ROAD": [
+      "comp",
+      "RAILROAD"
+    ],
+    "ROAD|WAY": [
+      "shar",
+      "RAIL"
+    ],
+    "RAIL|WAY": [
+      "comp",
+      "RAILWAY"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 4,
-    "shar": 2,
-    "score": 36
+    "comp": 6,
+    "shar": 0,
+    "score": 44
   }
 }

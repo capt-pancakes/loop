@@ -1,0 +1,72 @@
+{
+  "id": "4a50e653cdd0",
+  "words": [
+    "BLACK",
+    "BOARD",
+    "WALK",
+    "SIDE",
+    "MOUNTAIN",
+    "TOP"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BLACK|BOARD": [
+      "comp",
+      "BLACKBOARD"
+    ],
+    "BLACK|WALK": [
+      "shar",
+      "BOARD"
+    ],
+    "BLACK|SIDE": [
+      "shar",
+      "OUT"
+    ],
+    "BLACK|MOUNTAIN": [
+      "shar",
+      "TOP"
+    ],
+    "BLACK|TOP": [
+      "comp",
+      "BLACKTOP"
+    ],
+    "BOARD|WALK": [
+      "comp",
+      "BOARDWALK"
+    ],
+    "BOARD|SIDE": [
+      "shar",
+      "WALK"
+    ],
+    "BOARD|TOP": [
+      "shar",
+      "BLACK"
+    ],
+    "SIDE|WALK": [
+      "comp",
+      "SIDEWALK"
+    ],
+    "MOUNTAIN|WALK": [
+      "shar",
+      "SIDE"
+    ],
+    "MOUNTAIN|SIDE": [
+      "comp",
+      "MOUNTAINSIDE"
+    ],
+    "SIDE|TOP": [
+      "shar",
+      "HILL"
+    ],
+    "MOUNTAIN|TOP": [
+      "comp",
+      "MOUNTAINTOP"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 43
+  }
+}
