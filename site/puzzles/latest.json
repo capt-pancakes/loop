@@ -1,74 +1,70 @@
 {
-  "number": 167,
-  "date": "2026-12-21",
-  "id": "66d9b5739a7c",
+  "number": 168,
+  "date": "2026-12-22",
+  "id": "2831efae17f8",
   "words": [
-    "DOOR",
-    "STEP",
-    "SIDE",
-    "ROAD",
-    "RAIL",
-    "WAY"
+    "BALL",
+    "HAIR",
+    "CUT",
+    "SHORT",
+    "FALL",
+    "SNOW"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "DOOR|STEP": [
+    "BALL|HAIR": [
       "comp",
-      "DOORSTEP"
+      "HAIRBALL"
     ],
-    "DOOR|SIDE": [
+    "BALL|CUT": [
+      "shar",
+      "HAIR"
+    ],
+    "BALL|FALL": [
+      "shar",
+      "FOOT"
+    ],
+    "BALL|SNOW": [
+      "comp",
+      "SNOWBALL"
+    ],
+    "CUT|HAIR": [
+      "comp",
+      "HAIRCUT"
+    ],
+    "HAIR|SHORT": [
+      "shar",
+      "CUT"
+    ],
+    "HAIR|SNOW": [
+      "shar",
+      "BALL"
+    ],
+    "CUT|SHORT": [
+      "comp",
+      "SHORTCUT"
+    ],
+    "CUT|FALL": [
       "shar",
       "BACK"
     ],
-    "DOOR|RAIL": [
-      "shar",
-      "WAY"
-    ],
-    "DOOR|WAY": [
+    "FALL|SHORT": [
       "comp",
-      "DOORWAY"
+      "SHORTFALL"
     ],
-    "SIDE|STEP": [
+    "SHORT|SNOW": [
+      "shar",
+      "FALL"
+    ],
+    "FALL|SNOW": [
       "comp",
-      "SIDESTEP"
-    ],
-    "ROAD|STEP": [
-      "shar",
-      "SIDE"
-    ],
-    "STEP|WAY": [
-      "shar",
-      "DOOR"
-    ],
-    "ROAD|SIDE": [
-      "comp",
-      "ROADSIDE"
-    ],
-    "RAIL|SIDE": [
-      "shar",
-      "ROAD"
-    ],
-    "SIDE|WAY": [
-      "shar",
-      "WALK"
-    ],
-    "RAIL|ROAD": [
-      "comp",
-      "RAILROAD"
-    ],
-    "ROAD|WAY": [
-      "shar",
-      "RAIL"
-    ],
-    "RAIL|WAY": [
-      "comp",
-      "RAILWAY"
+      "SNOWFALL"
     ]
   },
   "meta": {
     "generator": "v1",
     "comp": 6,
     "shar": 0,
-    "score": 44
+    "score": 45
   }
 }

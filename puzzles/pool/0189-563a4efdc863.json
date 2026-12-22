@@ -1,0 +1,72 @@
+{
+  "id": "563a4efdc863",
+  "words": [
+    "DOOR",
+    "STOP",
+    "SHORT",
+    "FALL",
+    "WATER",
+    "WAY"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "DOOR|STOP": [
+      "comp",
+      "DOORSTOP"
+    ],
+    "DOOR|SHORT": [
+      "shar",
+      "STOP"
+    ],
+    "DOOR|FALL": [
+      "shar",
+      "BACK"
+    ],
+    "DOOR|WATER": [
+      "shar",
+      "WAY"
+    ],
+    "DOOR|WAY": [
+      "comp",
+      "DOORWAY"
+    ],
+    "SHORT|STOP": [
+      "comp",
+      "SHORTSTOP"
+    ],
+    "FALL|STOP": [
+      "shar",
+      "BACK"
+    ],
+    "STOP|WAY": [
+      "shar",
+      "DOOR"
+    ],
+    "FALL|SHORT": [
+      "comp",
+      "SHORTFALL"
+    ],
+    "SHORT|WATER": [
+      "shar",
+      "FALL"
+    ],
+    "FALL|WATER": [
+      "comp",
+      "WATERFALL"
+    ],
+    "FALL|WAY": [
+      "shar",
+      "FREE"
+    ],
+    "WATER|WAY": [
+      "comp",
+      "WATERWAY"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
