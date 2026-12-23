@@ -1,0 +1,60 @@
+{
+  "id": "00fa10e7d231",
+  "words": [
+    "COAT",
+    "LOAD",
+    "WORK",
+    "HOUSE",
+    "TREE",
+    "TOP"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "COAT|LOAD": [
+      "shar",
+      "OVER"
+    ],
+    "COAT|TREE": [
+      "shar",
+      "TOP"
+    ],
+    "COAT|TOP": [
+      "comp",
+      "TOPCOAT"
+    ],
+    "LOAD|WORK": [
+      "comp",
+      "WORKLOAD"
+    ],
+    "HOUSE|LOAD": [
+      "shar",
+      "WORK"
+    ],
+    "HOUSE|WORK": [
+      "comp",
+      "HOUSEWORK"
+    ],
+    "TREE|WORK": [
+      "shar",
+      "HOUSE"
+    ],
+    "HOUSE|TREE": [
+      "comp",
+      "TREEHOUSE"
+    ],
+    "HOUSE|TOP": [
+      "shar",
+      "TREE"
+    ],
+    "TOP|TREE": [
+      "comp",
+      "TREETOP"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 40
+  }
+}

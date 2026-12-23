@@ -1,70 +1,62 @@
 {
-  "number": 168,
-  "date": "2026-12-22",
-  "id": "2831efae17f8",
+  "number": 169,
+  "date": "2026-12-23",
+  "id": "a66e0f43fd4f",
   "words": [
-    "BALL",
-    "HAIR",
-    "CUT",
-    "SHORT",
-    "FALL",
-    "SNOW"
+    "BAG",
+    "HAND",
+    "FREE",
+    "STYLE",
+    "LIFE",
+    "PIPE"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BALL|HAIR": [
+    "BAG|HAND": [
       "comp",
-      "HAIRBALL"
+      "HANDBAG"
     ],
-    "BALL|CUT": [
+    "BAG|FREE": [
       "shar",
-      "HAIR"
+      "HAND"
     ],
-    "BALL|FALL": [
-      "shar",
-      "FOOT"
-    ],
-    "BALL|SNOW": [
+    "BAG|PIPE": [
       "comp",
-      "SNOWBALL"
+      "BAGPIPE"
     ],
-    "CUT|HAIR": [
+    "FREE|HAND": [
       "comp",
-      "HAIRCUT"
+      "FREEHAND"
     ],
-    "HAIR|SHORT": [
+    "HAND|STYLE": [
       "shar",
-      "CUT"
+      "FREE"
     ],
-    "HAIR|SNOW": [
+    "HAND|PIPE": [
       "shar",
-      "BALL"
+      "BAG"
     ],
-    "CUT|SHORT": [
+    "FREE|STYLE": [
       "comp",
-      "SHORTCUT"
+      "FREESTYLE"
     ],
-    "CUT|FALL": [
+    "FREE|LIFE": [
       "shar",
-      "BACK"
+      "STYLE"
     ],
-    "FALL|SHORT": [
+    "LIFE|STYLE": [
       "comp",
-      "SHORTFALL"
+      "LIFESTYLE"
     ],
-    "SHORT|SNOW": [
+    "LIFE|PIPE": [
       "shar",
-      "FALL"
-    ],
-    "FALL|SNOW": [
-      "comp",
-      "SNOWFALL"
+      "LINE"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 6,
-    "shar": 0,
-    "score": 45
+    "comp": 5,
+    "shar": 1,
+    "score": 41
   }
 }
