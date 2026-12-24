@@ -1,56 +1,56 @@
 {
-  "number": 169,
-  "date": "2026-12-23",
-  "id": "a66e0f43fd4f",
+  "number": 170,
+  "date": "2026-12-24",
+  "id": "1df13c16dc28",
   "words": [
-    "BAG",
-    "HAND",
-    "FREE",
-    "STYLE",
-    "LIFE",
-    "PIPE"
+    "BOY",
+    "PLAY",
+    "TIME",
+    "NIGHT",
+    "STICK",
+    "YARD"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BAG|HAND": [
+    "BOY|PLAY": [
       "comp",
-      "HANDBAG"
+      "PLAYBOY"
     ],
-    "BAG|FREE": [
+    "BOY|TIME": [
       "shar",
-      "HAND"
+      "PLAY"
     ],
-    "BAG|PIPE": [
+    "BOY|YARD": [
+      "shar",
+      "SCHOOL"
+    ],
+    "PLAY|TIME": [
       "comp",
-      "BAGPIPE"
+      "PLAYTIME"
     ],
-    "FREE|HAND": [
+    "NIGHT|PLAY": [
+      "shar",
+      "TIME"
+    ],
+    "NIGHT|TIME": [
       "comp",
-      "FREEHAND"
+      "NIGHTTIME"
     ],
-    "HAND|STYLE": [
+    "STICK|TIME": [
       "shar",
-      "FREE"
+      "NIGHT"
     ],
-    "HAND|PIPE": [
-      "shar",
-      "BAG"
-    ],
-    "FREE|STYLE": [
+    "NIGHT|STICK": [
       "comp",
-      "FREESTYLE"
+      "NIGHTSTICK"
     ],
-    "FREE|LIFE": [
+    "NIGHT|YARD": [
       "shar",
-      "STYLE"
+      "STICK"
     ],
-    "LIFE|STYLE": [
+    "STICK|YARD": [
       "comp",
-      "LIFESTYLE"
-    ],
-    "LIFE|PIPE": [
-      "shar",
-      "LINE"
+      "YARDSTICK"
     ]
   },
   "meta": {

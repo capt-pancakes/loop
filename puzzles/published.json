@@ -1,5 +1,5 @@
 {
-  "nextNumber": 170,
+  "nextNumber": 171,
   "puzzles": [
     {
       "number": 1,
@@ -2196,6 +2196,19 @@
         "STYLE",
         "LIFE",
         "PIPE"
+      ]
+    },
+    {
+      "number": 170,
+      "date": "2026-12-24",
+      "id": "1df13c16dc28",
+      "words": [
+        "BOY",
+        "PLAY",
+        "TIME",
+        "NIGHT",
+        "STICK",
+        "YARD"
       ]
     }
   ]

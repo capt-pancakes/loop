@@ -1,0 +1,60 @@
+{
+  "id": "72967170109c",
+  "words": [
+    "BREAK",
+    "DAY",
+    "TIME",
+    "WAR",
+    "LORD",
+    "HEART"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BREAK|DAY": [
+      "comp",
+      "DAYBREAK"
+    ],
+    "BREAK|TIME": [
+      "shar",
+      "OUT"
+    ],
+    "BREAK|HEART": [
+      "comp",
+      "HEARTBREAK"
+    ],
+    "DAY|TIME": [
+      "comp",
+      "DAYTIME"
+    ],
+    "DAY|WAR": [
+      "shar",
+      "TIME"
+    ],
+    "DAY|HEART": [
+      "shar",
+      "BREAK"
+    ],
+    "TIME|WAR": [
+      "comp",
+      "WARTIME"
+    ],
+    "LORD|TIME": [
+      "shar",
+      "WAR"
+    ],
+    "LORD|WAR": [
+      "comp",
+      "WARLORD"
+    ],
+    "HEART|LORD": [
+      "shar",
+      "LAND"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}
