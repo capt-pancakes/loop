@@ -1,0 +1,64 @@
+{
+  "id": "0d7eda8a304e",
+  "words": [
+    "DROP",
+    "HORSE",
+    "PLAY",
+    "GROUND",
+    "WATER",
+    "RAIN"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "DROP|HORSE": [
+      "shar",
+      "BACK"
+    ],
+    "DROP|GROUND": [
+      "shar",
+      "BACK"
+    ],
+    "DROP|WATER": [
+      "shar",
+      "RAIN"
+    ],
+    "DROP|RAIN": [
+      "comp",
+      "RAINDROP"
+    ],
+    "HORSE|PLAY": [
+      "comp",
+      "HORSEPLAY"
+    ],
+    "GROUND|HORSE": [
+      "shar",
+      "BACK"
+    ],
+    "GROUND|PLAY": [
+      "comp",
+      "PLAYGROUND"
+    ],
+    "PLAY|WATER": [
+      "shar",
+      "GROUND"
+    ],
+    "GROUND|WATER": [
+      "comp",
+      "GROUNDWATER"
+    ],
+    "GROUND|RAIN": [
+      "shar",
+      "WATER"
+    ],
+    "RAIN|WATER": [
+      "comp",
+      "RAINWATER"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 40
+  }
+}

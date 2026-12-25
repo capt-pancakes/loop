@@ -1,56 +1,56 @@
 {
-  "number": 170,
-  "date": "2026-12-24",
-  "id": "1df13c16dc28",
+  "number": 171,
+  "date": "2026-12-25",
+  "id": "53cc9009cb91",
   "words": [
-    "BOY",
-    "PLAY",
-    "TIME",
-    "NIGHT",
-    "STICK",
-    "YARD"
+    "DUST",
+    "MILL",
+    "WIND",
+    "TAIL",
+    "FISH",
+    "STAR"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BOY|PLAY": [
-      "comp",
-      "PLAYBOY"
-    ],
-    "BOY|TIME": [
+    "DUST|MILL": [
       "shar",
-      "PLAY"
+      "SAW"
     ],
-    "BOY|YARD": [
+    "DUST|FISH": [
       "shar",
-      "SCHOOL"
+      "STAR"
     ],
-    "PLAY|TIME": [
+    "DUST|STAR": [
       "comp",
-      "PLAYTIME"
+      "STARDUST"
     ],
-    "NIGHT|PLAY": [
+    "MILL|WIND": [
+      "comp",
+      "WINDMILL"
+    ],
+    "MILL|TAIL": [
       "shar",
-      "TIME"
+      "WIND"
     ],
-    "NIGHT|TIME": [
+    "TAIL|WIND": [
       "comp",
-      "NIGHTTIME"
+      "TAILWIND"
     ],
-    "STICK|TIME": [
+    "FISH|WIND": [
       "shar",
-      "NIGHT"
+      "TAIL"
     ],
-    "NIGHT|STICK": [
+    "FISH|TAIL": [
       "comp",
-      "NIGHTSTICK"
+      "FISHTAIL"
     ],
-    "NIGHT|YARD": [
+    "STAR|TAIL": [
       "shar",
-      "STICK"
+      "FISH"
     ],
-    "STICK|YARD": [
+    "FISH|STAR": [
       "comp",
-      "YARDSTICK"
+      "STARFISH"
     ]
   },
   "meta": {
