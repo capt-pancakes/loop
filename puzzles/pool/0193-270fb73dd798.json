@@ -1,0 +1,56 @@
+{
+  "id": "270fb73dd798",
+  "words": [
+    "FISH",
+    "GOLD",
+    "SMITH",
+    "LOCK",
+    "WIND",
+    "PIPE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "FISH|GOLD": [
+      "comp",
+      "GOLDFISH"
+    ],
+    "FISH|SMITH": [
+      "shar",
+      "GOLD"
+    ],
+    "FISH|WIND": [
+      "shar",
+      "TAIL"
+    ],
+    "FISH|PIPE": [
+      "shar",
+      "TAIL"
+    ],
+    "GOLD|SMITH": [
+      "comp",
+      "GOLDSMITH"
+    ],
+    "GOLD|LOCK": [
+      "shar",
+      "SMITH"
+    ],
+    "LOCK|SMITH": [
+      "comp",
+      "LOCKSMITH"
+    ],
+    "LOCK|WIND": [
+      "shar",
+      "DOWN"
+    ],
+    "PIPE|WIND": [
+      "comp",
+      "WINDPIPE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

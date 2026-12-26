@@ -1,62 +1,58 @@
 {
-  "number": 171,
-  "date": "2026-12-25",
-  "id": "53cc9009cb91",
+  "number": 172,
+  "date": "2026-12-26",
+  "id": "160364c27da7",
   "words": [
-    "DUST",
-    "MILL",
-    "WIND",
-    "TAIL",
-    "FISH",
-    "STAR"
+    "BROW",
+    "EYE",
+    "HEAD",
+    "STONE",
+    "MOON",
+    "LIGHT"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "DUST|MILL": [
-      "shar",
-      "SAW"
-    ],
-    "DUST|FISH": [
-      "shar",
-      "STAR"
-    ],
-    "DUST|STAR": [
+    "BROW|EYE": [
       "comp",
-      "STARDUST"
+      "EYEBROW"
     ],
-    "MILL|WIND": [
-      "comp",
-      "WINDMILL"
-    ],
-    "MILL|TAIL": [
+    "BROW|LIGHT": [
       "shar",
-      "WIND"
+      "HIGH"
     ],
-    "TAIL|WIND": [
-      "comp",
-      "TAILWIND"
-    ],
-    "FISH|WIND": [
+    "EYE|HEAD": [
       "shar",
-      "TAIL"
+      "RED"
     ],
-    "FISH|TAIL": [
+    "HEAD|STONE": [
       "comp",
-      "FISHTAIL"
+      "HEADSTONE"
     ],
-    "STAR|TAIL": [
+    "HEAD|MOON": [
       "shar",
-      "FISH"
+      "LIGHT"
     ],
-    "FISH|STAR": [
+    "HEAD|LIGHT": [
       "comp",
-      "STARFISH"
+      "HEADLIGHT"
+    ],
+    "MOON|STONE": [
+      "comp",
+      "MOONSTONE"
+    ],
+    "LIGHT|STONE": [
+      "shar",
+      "LIME"
+    ],
+    "LIGHT|MOON": [
+      "comp",
+      "MOONLIGHT"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 36
   }
 }
