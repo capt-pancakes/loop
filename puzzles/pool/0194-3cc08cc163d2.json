@@ -1,0 +1,56 @@
+{
+  "id": "3cc08cc163d2",
+  "words": [
+    "COAT",
+    "HAND",
+    "FARM",
+    "YARD",
+    "DROP",
+    "RAIN"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "COAT|HAND": [
+      "shar",
+      "OVER"
+    ],
+    "COAT|DROP": [
+      "shar",
+      "RAIN"
+    ],
+    "COAT|RAIN": [
+      "comp",
+      "RAINCOAT"
+    ],
+    "FARM|HAND": [
+      "comp",
+      "FARMHAND"
+    ],
+    "HAND|YARD": [
+      "shar",
+      "BACK"
+    ],
+    "DROP|HAND": [
+      "shar",
+      "BACK"
+    ],
+    "FARM|YARD": [
+      "comp",
+      "FARMYARD"
+    ],
+    "DROP|YARD": [
+      "shar",
+      "BACK"
+    ],
+    "DROP|RAIN": [
+      "comp",
+      "RAINDROP"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

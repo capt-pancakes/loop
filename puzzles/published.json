@@ -1,5 +1,5 @@
 {
-  "nextNumber": 173,
+  "nextNumber": 174,
   "puzzles": [
     {
       "number": 1,
@@ -2235,6 +2235,19 @@
         "STONE",
         "MOON",
         "LIGHT"
+      ]
+    },
+    {
+      "number": 173,
+      "date": "2026-12-27",
+      "id": "2704f2344e02",
+      "words": [
+        "ARM",
+        "BALL",
+        "FOOT",
+        "WAY",
+        "HIGH",
+        "CHAIR"
       ]
     }
   ]

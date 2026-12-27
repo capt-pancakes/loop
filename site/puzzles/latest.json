@@ -1,52 +1,52 @@
 {
-  "number": 172,
-  "date": "2026-12-26",
-  "id": "160364c27da7",
+  "number": 173,
+  "date": "2026-12-27",
+  "id": "2704f2344e02",
   "words": [
-    "BROW",
-    "EYE",
-    "HEAD",
-    "STONE",
-    "MOON",
-    "LIGHT"
+    "ARM",
+    "BALL",
+    "FOOT",
+    "WAY",
+    "HIGH",
+    "CHAIR"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BROW|EYE": [
-      "comp",
-      "EYEBROW"
+    "ARM|BALL": [
+      "shar",
+      "FIRE"
     ],
-    "BROW|LIGHT": [
+    "ARM|FOOT": [
+      "shar",
+      "REST"
+    ],
+    "ARM|HIGH": [
+      "shar",
+      "CHAIR"
+    ],
+    "ARM|CHAIR": [
+      "comp",
+      "ARMCHAIR"
+    ],
+    "BALL|FOOT": [
+      "comp",
+      "FOOTBALL"
+    ],
+    "FOOT|WAY": [
+      "shar",
+      "PATH"
+    ],
+    "HIGH|WAY": [
+      "comp",
+      "HIGHWAY"
+    ],
+    "CHAIR|WAY": [
       "shar",
       "HIGH"
     ],
-    "EYE|HEAD": [
-      "shar",
-      "RED"
-    ],
-    "HEAD|STONE": [
+    "CHAIR|HIGH": [
       "comp",
-      "HEADSTONE"
-    ],
-    "HEAD|MOON": [
-      "shar",
-      "LIGHT"
-    ],
-    "HEAD|LIGHT": [
-      "comp",
-      "HEADLIGHT"
-    ],
-    "MOON|STONE": [
-      "comp",
-      "MOONSTONE"
-    ],
-    "LIGHT|STONE": [
-      "shar",
-      "LIME"
-    ],
-    "LIGHT|MOON": [
-      "comp",
-      "MOONLIGHT"
+      "HIGHCHAIR"
     ]
   },
   "meta": {
