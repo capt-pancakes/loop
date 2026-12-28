@@ -1,58 +1,70 @@
 {
-  "number": 173,
-  "date": "2026-12-27",
-  "id": "2704f2344e02",
+  "number": 174,
+  "date": "2026-12-28",
+  "id": "95ac1f72fe5a",
   "words": [
-    "ARM",
-    "BALL",
-    "FOOT",
-    "WAY",
-    "HIGH",
-    "CHAIR"
+    "BOX",
+    "GEAR",
+    "SHIFT",
+    "NIGHT",
+    "STICK",
+    "MATCH"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "ARM|BALL": [
-      "shar",
-      "FIRE"
-    ],
-    "ARM|FOOT": [
-      "shar",
-      "REST"
-    ],
-    "ARM|HIGH": [
-      "shar",
-      "CHAIR"
-    ],
-    "ARM|CHAIR": [
+    "BOX|GEAR": [
       "comp",
-      "ARMCHAIR"
+      "GEARBOX"
     ],
-    "BALL|FOOT": [
-      "comp",
-      "FOOTBALL"
-    ],
-    "FOOT|WAY": [
+    "BOX|SHIFT": [
       "shar",
-      "PATH"
+      "GEAR"
     ],
-    "HIGH|WAY": [
-      "comp",
-      "HIGHWAY"
-    ],
-    "CHAIR|WAY": [
+    "BOX|STICK": [
       "shar",
-      "HIGH"
+      "MATCH"
     ],
-    "CHAIR|HIGH": [
+    "BOX|MATCH": [
       "comp",
-      "HIGHCHAIR"
+      "MATCHBOX"
+    ],
+    "GEAR|SHIFT": [
+      "comp",
+      "GEARSHIFT"
+    ],
+    "GEAR|NIGHT": [
+      "shar",
+      "SHIFT"
+    ],
+    "GEAR|MATCH": [
+      "shar",
+      "BOX"
+    ],
+    "NIGHT|SHIFT": [
+      "comp",
+      "NIGHTSHIFT"
+    ],
+    "SHIFT|STICK": [
+      "shar",
+      "NIGHT"
+    ],
+    "NIGHT|STICK": [
+      "comp",
+      "NIGHTSTICK"
+    ],
+    "MATCH|NIGHT": [
+      "shar",
+      "STICK"
+    ],
+    "MATCH|STICK": [
+      "comp",
+      "MATCHSTICK"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 4,
-    "shar": 2,
-    "score": 36
+    "comp": 6,
+    "shar": 0,
+    "score": 44
   }
 }

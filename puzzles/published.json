@@ -1,5 +1,5 @@
 {
-  "nextNumber": 174,
+  "nextNumber": 175,
   "puzzles": [
     {
       "number": 1,
@@ -2248,6 +2248,19 @@
         "WAY",
         "HIGH",
         "CHAIR"
+      ]
+    },
+    {
+      "number": 174,
+      "date": "2026-12-28",
+      "id": "95ac1f72fe5a",
+      "words": [
+        "BOX",
+        "GEAR",
+        "SHIFT",
+        "NIGHT",
+        "STICK",
+        "MATCH"
       ]
     }
   ]

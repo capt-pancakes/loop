@@ -1,0 +1,72 @@
+{
+  "id": "0cc8ec511111",
+  "words": [
+    "GRAND",
+    "MASTER",
+    "HEAD",
+    "LETTER",
+    "NEWS",
+    "STAND"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "GRAND|MASTER": [
+      "comp",
+      "GRANDMASTER"
+    ],
+    "GRAND|HEAD": [
+      "shar",
+      "MASTER"
+    ],
+    "GRAND|NEWS": [
+      "shar",
+      "STAND"
+    ],
+    "GRAND|STAND": [
+      "comp",
+      "GRANDSTAND"
+    ],
+    "HEAD|MASTER": [
+      "comp",
+      "HEADMASTER"
+    ],
+    "LETTER|MASTER": [
+      "shar",
+      "HEAD"
+    ],
+    "MASTER|STAND": [
+      "shar",
+      "GRAND"
+    ],
+    "HEAD|LETTER": [
+      "comp",
+      "LETTERHEAD"
+    ],
+    "HEAD|NEWS": [
+      "shar",
+      "LETTER"
+    ],
+    "HEAD|STAND": [
+      "shar",
+      "BAND"
+    ],
+    "LETTER|NEWS": [
+      "comp",
+      "NEWSLETTER"
+    ],
+    "LETTER|STAND": [
+      "shar",
+      "NEWS"
+    ],
+    "NEWS|STAND": [
+      "comp",
+      "NEWSSTAND"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
