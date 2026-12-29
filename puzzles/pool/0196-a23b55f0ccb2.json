@@ -1,0 +1,68 @@
+{
+  "id": "a23b55f0ccb2",
+  "words": [
+    "BASKET",
+    "CASE",
+    "BOOK",
+    "MARK",
+    "LAND",
+    "WASTE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BASKET|CASE": [
+      "comp",
+      "BASKETCASE"
+    ],
+    "BASKET|BOOK": [
+      "shar",
+      "CASE"
+    ],
+    "BASKET|LAND": [
+      "shar",
+      "WASTE"
+    ],
+    "BASKET|WASTE": [
+      "comp",
+      "WASTEBASKET"
+    ],
+    "BOOK|CASE": [
+      "comp",
+      "BOOKCASE"
+    ],
+    "CASE|MARK": [
+      "shar",
+      "BOOK"
+    ],
+    "CASE|WASTE": [
+      "shar",
+      "BASKET"
+    ],
+    "BOOK|MARK": [
+      "comp",
+      "BOOKMARK"
+    ],
+    "BOOK|LAND": [
+      "shar",
+      "MARK"
+    ],
+    "LAND|MARK": [
+      "comp",
+      "LANDMARK"
+    ],
+    "MARK|WASTE": [
+      "shar",
+      "LAND"
+    ],
+    "LAND|WASTE": [
+      "comp",
+      "WASTELAND"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 6,
+    "shar": 0,
+    "score": 44
+  }
+}
