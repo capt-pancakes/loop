@@ -1,0 +1,60 @@
+{
+  "id": "88a97db6410b",
+  "words": [
+    "BLIND",
+    "COLOR",
+    "WAY",
+    "DOOR",
+    "MAN",
+    "SNOW"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BLIND|COLOR": [
+      "comp",
+      "COLORBLIND"
+    ],
+    "BLIND|MAN": [
+      "shar",
+      "SNOW"
+    ],
+    "BLIND|SNOW": [
+      "comp",
+      "SNOWBLIND"
+    ],
+    "COLOR|WAY": [
+      "shar",
+      "WATER"
+    ],
+    "COLOR|SNOW": [
+      "shar",
+      "BLIND"
+    ],
+    "DOOR|WAY": [
+      "comp",
+      "DOORWAY"
+    ],
+    "MAN|WAY": [
+      "shar",
+      "DOOR"
+    ],
+    "DOOR|MAN": [
+      "comp",
+      "DOORMAN"
+    ],
+    "DOOR|SNOW": [
+      "shar",
+      "MAN"
+    ],
+    "MAN|SNOW": [
+      "comp",
+      "SNOWMAN"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}

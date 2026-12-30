@@ -1,70 +1,70 @@
 {
-  "number": 175,
-  "date": "2026-12-29",
-  "id": "3dfcdefee24c",
+  "number": 176,
+  "date": "2026-12-30",
+  "id": "b866bb914d6e",
   "words": [
-    "HIGH",
-    "LAND",
-    "MARK",
-    "POST",
-    "LAMP",
-    "LIGHT"
+    "BULL",
+    "DOG",
+    "HOUSE",
+    "WHEEL",
+    "CHAIR",
+    "MAN"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "HIGH|LAND": [
+    "BULL|DOG": [
       "comp",
-      "HIGHLAND"
+      "BULLDOG"
     ],
-    "HIGH|MARK": [
+    "BULL|HOUSE": [
       "shar",
-      "LAND"
+      "DOG"
     ],
-    "HIGH|LAMP": [
+    "BULL|MAN": [
       "shar",
-      "LIGHT"
+      "FROG"
     ],
-    "HIGH|LIGHT": [
+    "DOG|HOUSE": [
       "comp",
-      "HIGHLIGHT"
+      "DOGHOUSE"
     ],
-    "LAND|MARK": [
-      "comp",
-      "LANDMARK"
-    ],
-    "LAND|POST": [
+    "DOG|WHEEL": [
       "shar",
-      "MARK"
+      "HOUSE"
     ],
-    "LAND|LIGHT": [
+    "DOG|MAN": [
       "shar",
-      "HIGH"
+      "WATCH"
     ],
-    "MARK|POST": [
+    "HOUSE|WHEEL": [
       "comp",
-      "POSTMARK"
+      "WHEELHOUSE"
     ],
-    "LAMP|MARK": [
+    "CHAIR|HOUSE": [
       "shar",
-      "POST"
+      "WHEEL"
     ],
-    "LAMP|POST": [
-      "comp",
-      "LAMPPOST"
-    ],
-    "LIGHT|POST": [
+    "HOUSE|MAN": [
       "shar",
-      "LAMP"
+      "FIRE"
     ],
-    "LAMP|LIGHT": [
+    "CHAIR|WHEEL": [
       "comp",
-      "LAMPLIGHT"
+      "WHEELCHAIR"
+    ],
+    "MAN|WHEEL": [
+      "shar",
+      "CHAIR"
+    ],
+    "CHAIR|MAN": [
+      "comp",
+      "CHAIRMAN"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 6,
-    "shar": 0,
-    "score": 44
+    "comp": 5,
+    "shar": 1,
+    "score": 41
   }
 }
