@@ -1,0 +1,60 @@
+{
+  "id": "4707a085e1d8",
+  "words": [
+    "BEE",
+    "HONEY",
+    "DEW",
+    "KICK",
+    "SIDE",
+    "LINE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BEE|HONEY": [
+      "comp",
+      "HONEYBEE"
+    ],
+    "BEE|DEW": [
+      "shar",
+      "HONEY"
+    ],
+    "BEE|SIDE": [
+      "shar",
+      "LINE"
+    ],
+    "BEE|LINE": [
+      "comp",
+      "BEELINE"
+    ],
+    "DEW|HONEY": [
+      "comp",
+      "HONEYDEW"
+    ],
+    "HONEY|LINE": [
+      "shar",
+      "BEE"
+    ],
+    "DEW|KICK": [
+      "shar",
+      "DROP"
+    ],
+    "KICK|SIDE": [
+      "comp",
+      "SIDEKICK"
+    ],
+    "KICK|LINE": [
+      "shar",
+      "SIDE"
+    ],
+    "LINE|SIDE": [
+      "comp",
+      "SIDELINE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 41
+  }
+}

@@ -1,64 +1,60 @@
 {
-  "number": 176,
-  "date": "2026-12-30",
-  "id": "b866bb914d6e",
+  "number": 177,
+  "date": "2026-12-31",
+  "id": "2a38ac3e7311",
   "words": [
-    "BULL",
-    "DOG",
-    "HOUSE",
-    "WHEEL",
-    "CHAIR",
-    "MAN"
+    "BAR",
+    "BELL",
+    "COW",
+    "HIDE",
+    "LINE",
+    "SIDE"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "BULL|DOG": [
+    "BAR|BELL": [
       "comp",
-      "BULLDOG"
+      "BARBELL"
     ],
-    "BULL|HOUSE": [
+    "BAR|COW": [
       "shar",
-      "DOG"
+      "BELL"
     ],
-    "BULL|MAN": [
+    "BAR|LINE": [
       "shar",
-      "FROG"
+      "SIDE"
     ],
-    "DOG|HOUSE": [
+    "BAR|SIDE": [
       "comp",
-      "DOGHOUSE"
+      "SIDEBAR"
     ],
-    "DOG|WHEEL": [
-      "shar",
-      "HOUSE"
-    ],
-    "DOG|MAN": [
-      "shar",
-      "WATCH"
-    ],
-    "HOUSE|WHEEL": [
+    "BELL|COW": [
       "comp",
-      "WHEELHOUSE"
+      "COWBELL"
     ],
-    "CHAIR|HOUSE": [
+    "BELL|HIDE": [
       "shar",
-      "WHEEL"
+      "COW"
     ],
-    "HOUSE|MAN": [
+    "BELL|SIDE": [
       "shar",
-      "FIRE"
+      "BAR"
     ],
-    "CHAIR|WHEEL": [
+    "COW|HIDE": [
       "comp",
-      "WHEELCHAIR"
+      "COWHIDE"
     ],
-    "MAN|WHEEL": [
+    "HIDE|LINE": [
       "shar",
-      "CHAIR"
+      "OUT"
     ],
-    "CHAIR|MAN": [
+    "HIDE|SIDE": [
+      "shar",
+      "OUT"
+    ],
+    "LINE|SIDE": [
       "comp",
-      "CHAIRMAN"
+      "SIDELINE"
     ]
   },
   "meta": {

@@ -1,5 +1,5 @@
 {
-  "nextNumber": 177,
+  "nextNumber": 178,
   "puzzles": [
     {
       "number": 1,
@@ -2287,6 +2287,19 @@
         "WHEEL",
         "CHAIR",
         "MAN"
+      ]
+    },
+    {
+      "number": 177,
+      "date": "2026-12-31",
+      "id": "2a38ac3e7311",
+      "words": [
+        "BAR",
+        "BELL",
+        "COW",
+        "HIDE",
+        "LINE",
+        "SIDE"
       ]
     }
   ]
