@@ -1,0 +1,64 @@
+{
+  "id": "0e8b1c879352",
+  "words": [
+    "BEE",
+    "HONEY",
+    "MOON",
+    "LIGHT",
+    "FLOOD",
+    "KEEPER"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "BEE|HONEY": [
+      "comp",
+      "HONEYBEE"
+    ],
+    "BEE|MOON": [
+      "shar",
+      "HONEY"
+    ],
+    "BEE|KEEPER": [
+      "comp",
+      "BEEKEEPER"
+    ],
+    "HONEY|MOON": [
+      "comp",
+      "HONEYMOON"
+    ],
+    "HONEY|LIGHT": [
+      "shar",
+      "MOON"
+    ],
+    "HONEY|KEEPER": [
+      "shar",
+      "BEE"
+    ],
+    "LIGHT|MOON": [
+      "comp",
+      "MOONLIGHT"
+    ],
+    "FLOOD|MOON": [
+      "shar",
+      "LIGHT"
+    ],
+    "FLOOD|LIGHT": [
+      "comp",
+      "FLOODLIGHT"
+    ],
+    "KEEPER|LIGHT": [
+      "shar",
+      "HOUSE"
+    ],
+    "FLOOD|KEEPER": [
+      "shar",
+      "GATE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 5,
+    "shar": 1,
+    "score": 40
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "nextNumber": 178,
+  "nextNumber": 179,
   "puzzles": [
     {
       "number": 1,
@@ -2300,6 +2300,19 @@
         "HIDE",
         "LINE",
         "SIDE"
+      ]
+    },
+    {
+      "number": 178,
+      "date": "2027-01-01",
+      "id": "d816f7435105",
+      "words": [
+        "ACHE",
+        "EAR",
+        "BOOK",
+        "HAND",
+        "PICK",
+        "TOOTH"
       ]
     }
   ]
