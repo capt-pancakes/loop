@@ -1,0 +1,56 @@
+{
+  "id": "11fa61f31120",
+  "words": [
+    "EAR",
+    "GUN",
+    "MAN",
+    "WATCH",
+    "SMART",
+    "PHONE"
+  ],
+  "anchorIndex": 0,
+  "bonds": {
+    "EAR|GUN": [
+      "shar",
+      "SHOT"
+    ],
+    "EAR|SMART": [
+      "shar",
+      "PHONE"
+    ],
+    "EAR|PHONE": [
+      "comp",
+      "EARPHONE"
+    ],
+    "GUN|MAN": [
+      "shar",
+      "FIRE"
+    ],
+    "MAN|WATCH": [
+      "comp",
+      "WATCHMAN"
+    ],
+    "MAN|SMART": [
+      "shar",
+      "WATCH"
+    ],
+    "SMART|WATCH": [
+      "comp",
+      "SMARTWATCH"
+    ],
+    "PHONE|WATCH": [
+      "shar",
+      "SMART"
+    ],
+    "PHONE|SMART": [
+      "comp",
+      "SMARTPHONE"
+    ]
+  },
+  "meta": {
+    "generator": "v1",
+    "comp": 4,
+    "shar": 2,
+    "score": 36
+  }
+}

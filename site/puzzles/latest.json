@@ -1,66 +1,62 @@
 {
-  "number": 178,
-  "date": "2027-01-01",
-  "id": "d816f7435105",
+  "number": 179,
+  "date": "2027-01-02",
+  "id": "7c21488af2eb",
   "words": [
-    "ACHE",
-    "EAR",
-    "BOOK",
-    "HAND",
-    "PICK",
-    "TOOTH"
+    "DARK",
+    "LEG",
+    "WORK",
+    "FIRE",
+    "MAN",
+    "SHOW"
   ],
   "anchorIndex": 0,
   "bonds": {
-    "ACHE|EAR": [
+    "DARK|LEG": [
+      "shar",
+      "ROOM"
+    ],
+    "DARK|SHOW": [
+      "shar",
+      "ROOM"
+    ],
+    "LEG|WORK": [
       "comp",
-      "EARACHE"
+      "LEGWORK"
     ],
-    "ACHE|HAND": [
+    "FIRE|LEG": [
       "shar",
-      "BACK"
+      "WORK"
     ],
-    "ACHE|PICK": [
+    "LEG|SHOW": [
       "shar",
-      "TOOTH"
+      "ROOM"
     ],
-    "ACHE|TOOTH": [
+    "FIRE|WORK": [
       "comp",
-      "TOOTHACHE"
+      "FIREWORK"
     ],
-    "BOOK|EAR": [
+    "MAN|WORK": [
       "shar",
-      "WORM"
+      "FIRE"
     ],
-    "EAR|TOOTH": [
-      "shar",
-      "ACHE"
-    ],
-    "BOOK|HAND": [
+    "FIRE|MAN": [
       "comp",
-      "HANDBOOK"
+      "FIREMAN"
     ],
-    "BOOK|PICK": [
+    "FIRE|SHOW": [
       "shar",
-      "POCKET"
+      "MAN"
     ],
-    "HAND|PICK": [
+    "MAN|SHOW": [
       "comp",
-      "HANDPICK"
-    ],
-    "HAND|TOOTH": [
-      "shar",
-      "PICK"
-    ],
-    "PICK|TOOTH": [
-      "comp",
-      "TOOTHPICK"
+      "SHOWMAN"
     ]
   },
   "meta": {
     "generator": "v1",
-    "comp": 5,
-    "shar": 1,
-    "score": 41
+    "comp": 4,
+    "shar": 2,
+    "score": 37
   }
 }
